@@ -44,7 +44,7 @@ The ability to be configured with ease is another feature of VirPipe.
 
 How to configure the Pipeline is described at [Configuration](https://github.com/KijinKims/VirPipe/wiki/Configuration) page. If you are okay with a default configuration, you can skip it.
 
-VirPipe is installed by moving [Nextflow](https://www.nextflow.io) scripts that actually contains the workflow for analyses under Python [site-packages] (https://stackoverflow.com/a/31384640) directory. When it runs, compiled Python wrapper code executes the proper Nextflow script.
+VirPipe is installed by moving [Nextflow](https://www.nextflow.io) scripts that actually contains the workflow for analyses under Python [site-packages](https://stackoverflow.com/a/31384640) directory. When it runs, compiled Python wrapper code executes the proper Nextflow script.
 In practice, [sdist](https://docs.python.org/3/distutils/sourcedist.html) option of setuptools let VirPipe's package include the Nextflow scripts.
 
 This step can be done simply by executing the shell script 'install.sh' under src folder.
