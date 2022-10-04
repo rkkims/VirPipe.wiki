@@ -10,7 +10,7 @@ The installation of VirPipe consists of the steps as follows:
 
 [Download Docker containers](#docker)
 
-Each step only has very few commands to be executed. You could make it just by following the instructions as described here.
+Each step only has very few commands to execute. You could make it just by following the instructions as described here.
 
 # Clone the git repository <a name="clone"></a>
 
