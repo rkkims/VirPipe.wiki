@@ -1,4 +1,4 @@
-VirPipe is intended to run on **Linux**. It is highly likely not to run on other OS.
+NOTE! VirPipe is intended to run on **Linux**. It is highly likely not to run on other OS.
 
 The requirements of VirPipe are [Git](https://git-scm.com), [Conda](https://conda.io) and [Docker](https://www.docker.com).
 
