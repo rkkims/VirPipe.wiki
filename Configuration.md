@@ -25,7 +25,9 @@ The reason why VirPipe should be reinstalled is related to the internal workflow
 
 # Internal workflow of VirPipe
 
-Once a VirPipe command is executed, VirPipe's Python wrapper builds the Nextflow command line by assembling 1) the path of the Nextflow script responsible for the given subcommand, 2) the path of the configuration file matching to the Nextflow script and 3) forwarded parameters from the VirPipe command. At this point, **VirPipe locates 1) and 2) at [site-packages](https://stackoverflow.com/questions/31384639/what-is-pythons-site-packages-directory/31384640#31384640) directory not at src/virpipe/nextflow_modules.** Therefore, we should move the modified configuration files into site-packages directory by reinstalling the package. Otherwise, VirPipe uses the old configuration file under site-packages and your modification will not be reflected.
+Once a VirPipe command is executed, VirPipe's Python wrapper builds the Nextflow command line by assembling 1) the path of the Nextflow script responsible for the given subcommand, 2) the path of the configuration file matching to the Nextflow script and 3) forwarded parameters from the VirPipe command. 
+
+At this point, **VirPipe locates 1) and 2) at [site-packages](https://stackoverflow.com/questions/31384639/what-is-pythons-site-packages-directory/31384640#31384640) directory not at src/virpipe/nextflow_modules.** Therefore, we should move the modified configuration files into site-packages directory by reinstalling the package. Otherwise, VirPipe uses the old configuration file under site-packages and your modification will not be reflected.
 
 # Replacement of configuration file by using the option `--config` or `-c`
 
