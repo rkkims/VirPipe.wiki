@@ -2,15 +2,15 @@ Some subcommands of VirPipe make use of database file(s) for its running. If it 
 
 VirPipe looks for every database under the location `$VP_DB`, which is an environment variable. As a default, `$VP_DB` is set with `~/VP_DB`. (`~` means user's home folder) If you want to set another location as the database folder, you can change the value of `$VP_DB` like below:
 
-'''console
+```console
 export VP_DB=/another/location/for/database/folder
-'''
+```
 
 But keep in mind that this change only applies to the current terminal, if you want to let the change persist:
 
-'''console
+```console
 echo 'export VP_DB=/another/location/for/database/folder' >> ~/.bash_profile
-'''
+```
 
 and close and reopen the terminal.
 
