@@ -1,6 +1,8 @@
 Some subcommands of VirPipe make use of database file(s) for its running. If it doesn't exist, VirPipe will stop the execution and raise an error. So, please make sure that you prepare the database and put it in an exact location as described below.
 
-VirPipe looks for every database under the location `$VP_DB`, which is an environment variable. As a default, `$VP_DB` is set with `~/VP_DB`. (`~` means user's home folder) If you want to set another location as the database folder, you can change the value of `$VP_DB` like below:
+VirPipe looks for every database under the location `$VP_DB`, which is an environment variable. As a default, `$VP_DB` is set with `~/VP_DB`. (`~` means user's home folder) 
+
+If you want to set another location as the database folder, you can change the value of `$VP_DB` like below:
 
 ```console
 export VP_DB=/another/location/for/database/folder
