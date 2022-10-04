@@ -33,6 +33,6 @@ At this point, **VirPipe locates 1) and 2) at [site-packages](https://stackoverf
 
 There can be situations when you don't want to make a permanent change in configurations. In those cases, you can explicitly designate the configuration file you wish to use for your run.
 
-Say, your run couldn't produce the proper result for first attempts and you suspect that some parameters need to be fixed. You may need several trial runs of the pipeline with distinct parameter sets to find the most suitable parameter set. In such cases, it would be annoying to reinstall the package iteratively.
+Say, your run couldn't produce the proper result for first attempts and you suspect that some parameters need to be fixed. You may need several trial runs of the pipeline with distinct parameter sets to find the most suitable one. In such cases, it would be annoying to reinstall the package iteratively.
 
 Instead, you can give the option `--config` or `-c` with the path of a configuration file. Then, Python wrapper will use this configuration instead of the one under site-packages directory. For the configuration file, you can either use the configuration files under [src/virpipe/nextflow_modules](https://github.com/KijinKims/VirPipe/tree/master/src/virpipe/nextflow_modules) after making some changes to them or copy them to other locations and then give changes. In the latter case, they can be collected and reused for future runs.
