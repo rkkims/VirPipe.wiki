@@ -11,7 +11,7 @@ export VP_DB=/another/location/for/database/folder
 But keep in mind that this change only applies to the current terminal, if you want to let the change persist:
 
 ```console
-echo 'export VP_DB=/another/location/for/database/folder' >> ~/.bash_profile
+echo 'export VP_DB=/another/location/for/database/folder' >> ~/.bash_profile # any shell profile file if you are using other than bash
 ```
 
 and close and reopen the terminal.
