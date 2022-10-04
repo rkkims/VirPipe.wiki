@@ -1,5 +1,5 @@
 # Change the default setting
-Once you install the VirPipe, it has a default setting for each command that was used for the running of sample dataset. However, one setting cannot be best for every input data because each has different properties e.g. number of reads, average read length. So, you might want to adjust some parameters of your pipeline to fit your needs well. 
+Once you install the VirPipe, it has a default setting for each command that was used for the running of sample dataset. However, one setting cannot be best for every input data because each has different properties e.g. number of reads, average read length. So, you might want to adjust some parameters to fit your needs. 
 
 Configuration of VirPipe can be done by modifying the Nextflow configuration file under [src/virpipe/nextflow_modules](https://github.com/KijinKims/VirPipe/tree/master/src/virpipe/nextflow_modules). They have the extension `.config`.
 
