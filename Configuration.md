@@ -21,7 +21,7 @@ sh install.sh
 
 If you complete it, VirPipe will run with the changed default setting.
 
-The reason why VirPipe should be reinstalled related to the internal workflow of VirPipe. If you want to know more, please read below.
+The reason why VirPipe should be reinstalled is related to the internal workflow of VirPipe. If you want to know more, please read below.
 
 # Internal workflow of VirPipe
 
