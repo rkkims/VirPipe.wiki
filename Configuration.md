@@ -39,8 +39,13 @@ Instead, you can give the option `--config` or `-c` with the path of a configura
 
 For example:
 ```console
+#copy the configuration file
 cp virpipe/src/virpipe/nextflow_modules/all.config /some/location/modified_all.config
+
+# open the configuration file
 vi /some/location/modified_all.config
-# give changes in modified_all.config
+# make changes and save
+
+# execute VirPipe command with modified configuration file by feeding its path to the option -c
 virpipe all -c /some/location/modified_all.config ...(other options)
 ```
