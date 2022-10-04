@@ -73,6 +73,6 @@ sh docker_pull_list_of_images.sh docker_images.list
 ```
 
 # Build databases <a name="database"></a>
-Please refer to [Building databases](https://github.com/KijinKims/VirPipe/wiki/Building-database)
+Please refer to [Building databases](https://github.com/KijinKims/VirPipe/wiki/Building-database).
 
 If you completed all steps above, you are ready to use VirPipe. You can test the installation by [testing the program](https://github.com/KijinKims/VirPipe/wiki/testing).
