@@ -11,7 +11,7 @@ ls *config
 
 Each subcommand (or subtask) has its own configuration file, so you need to modify the correct one. ~The configuration files have comment lines for each parameter that explains its role and the effect of change in the value.~(not done yet)
 
-**Important!!** After giving some changes in configuration files, **VirPipe needs to be reinstalled!** 
+**Important!!** After giving changes in configuration files, **VirPipe needs to be reinstalled!** 
 Note! Don't forget to switch the conda environment.
 ```console
 conda activate virpipe
