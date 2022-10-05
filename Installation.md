@@ -12,7 +12,7 @@ The installation of VirPipe consists of the steps as follows:
 
 [Download Docker containers](#docker)
 
-[Build databases](#database)
+[Link to databases](#database)
 
 Each step only has very few commands to execute. You could make it just by following the instructions as described here.
 
@@ -74,7 +74,7 @@ cd ..
 sh docker_pull_list_of_images.sh docker_images.list
 ```
 
-# Build databases <a name="database"></a>
-Please refer to [Building databases](https://github.com/KijinKims/VirPipe/wiki/Building-database).
+# link to databases <a name="database"></a>
+Please refer to [Link to databases](https://github.com/KijinKims/VirPipe/wiki/Link-to-database).
 
 If you completed all steps above, you are ready to use VirPipe. You can test the installation by [testing the program](https://github.com/KijinKims/VirPipe/wiki/testing).
