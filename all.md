@@ -9,4 +9,4 @@ Below is the workflow diagram showing what tasks are executed in which order.
 # Options
 - `--host-genome`:
 - `--assembly-tool`:
-- `--skip-*`:
+- `--skip-*`: (qc, filter-read, host-genome, map, taxclassify, assembly, blast, zoonosis)
