@@ -36,7 +36,7 @@ For example,
 ```console
 mkdir -p $VP_DB/kraken2 && cd $VP_DB/kraken2
 # Download the viral Refseq index (NOTE! below address is not valid. copy the correct address from Kraken2 Refseq index page)
-wget https://genome-idx.s3.amazonaws.com/kraken/k2_viral_xxxxxx.tar.gz && tar
+wget https://genome-idx.s3.amazonaws.com/kraken/k2_viral_xxxxxx.tar.gz && tar -xzvf https://genome-idx.s3.amazonaws.com/kraken/k2_viral_xxxxxx.tar.gz
 ```
 
 # BLAST Database
