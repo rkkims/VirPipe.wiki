@@ -16,4 +16,18 @@ In this page, the options shared by all or some subcommands are introduced.
 
 - `--outdir`:
 
+- `--file-input`:
+
 - `--platform`:
+
+- `--resume`:
+
+- `--modules-dir`:
+
+- `--config`:
+
+- `--with-report`:
+
+- `--with-trace`:
+
+- `--with-timeline`:
