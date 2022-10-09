@@ -4,4 +4,5 @@
 # [Link to database](https://github.com/KijinKims/VirPipe/wiki/Link-to-database)
 # [Test](https://github.com/KijinKims/VirPipe/wiki/Test)
 # [Subcommands](https://github.com/KijinKims/VirPipe/wiki/Subcommands)
-> QC
+> qc(https://github.com/KijinKims/VirPipe/wiki/qc)
+> map(https://github.com/KijinKims/VirPipe/wiki/map)
