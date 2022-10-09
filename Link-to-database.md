@@ -48,7 +48,7 @@ wget https://genome-idx.s3.amazonaws.com/kraken/k2_viral_xxxxxx.tar.gz && tar -x
 ```
 
 # BLAST Database
-VirPipe runs BLAST as a [post assembly](https://github.com/KijinKims/VirPipe/wiki/post_assembly) analysis. The default location of BLAST database is set as `$VP_DB/blast`.
+VirPipe runs BLAST as a [post assembly](https://github.com/KijinKims/VirPipe/wiki/postassembly) analysis. The default location of BLAST database is set as `$VP_DB/blast`.
 
 
 ## Download the prebuilt BLAST database
