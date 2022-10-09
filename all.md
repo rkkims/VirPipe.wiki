@@ -1,4 +1,3 @@
-# `all`
 `all` subcommand executes all tasks available in VirPipe in a reasonable order.
 
 # Workflow
