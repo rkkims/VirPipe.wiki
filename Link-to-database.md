@@ -26,7 +26,7 @@ As a default, VirPipe regards every `.fasta` and `.fa` file in the directory `$V
 Some alternative ways to add references by giving command line options are described at `map`'s [manual page](https://github.com/KijinKims/VirPipe/wiki/map).
 
 # Kraken2 Database
-VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for taxonomic classification. The default location for Kraken2 database is set as `$VP_DB/kraken2`.
+VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify). The default location for Kraken2 database is set as `$VP_DB/kraken2`.
 
 Kraken2 database can be downloaded at [Kraken2 Refseq index page](https://benlangmead.github.io/aws-indexes/k2) or built as explained at [official kraken2 github](https://github.com/DerrickWood/kraken2/wiki/Manual#custom-databases).
 
@@ -40,5 +40,6 @@ wget https://genome-idx.s3.amazonaws.com/kraken/k2_viral_xxxxxx.tar.gz && tar -x
 ```
 
 # BLAST Database
+VirPipe runs BLAST as a [post assembly](https://github.com/KijinKims/VirPipe/wiki/post_assembly) analysis. The default location of BLAST database is set as `$VP_DB/blast`.
 
 # Taxonomy Database
