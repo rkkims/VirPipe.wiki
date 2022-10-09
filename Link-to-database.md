@@ -84,6 +84,6 @@ If you successfully complete until the last command, you are done with building 
 ```console
 virpipe post_assembly blast --prefix test --x input.fastq --blast-db-name viruses
 ```
-or by modifying the [configuration file](https://github.com/KijinKims/VirPipe/blob/master/src/virpipe/modules/post_assembly_blast.config).
+or by setting the `blast-db-name` variable of [BLAST configuration file](https://github.com/KijinKims/VirPipe/blob/master/src/virpipe/modules/post_assembly_blast.config) to the dbname you used.
 
 # Taxonomy Database
