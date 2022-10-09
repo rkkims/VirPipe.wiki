@@ -12,7 +12,7 @@
 
 > [filter](https://github.com/KijinKims/VirPipe/wiki/filter)
 
-> [tax_classify](https://github.com/KijinKims/VirPipe/wiki/tax_classify)
+> [taxclassify](https://github.com/KijinKims/VirPipe/wiki/taxclassify)
 
 > [assembly](https://github.com/KijinKims/VirPipe/wiki/assembly)
 
