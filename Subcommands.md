@@ -10,15 +10,14 @@ In this page, the options shared by all or some subcommands are introduced.
 
 ## Required
 - `--x`:
+- `--x2`:
 - `--prefix` or `-p`:
-
+- `--platform`:
 
 
 ## Optional
-- `--x2`:
 - `--outdir` or `-o`:
 - `--file-input` or `-f`:
-- `--platform`:
 - `--resume` or `-r`:
 - `--modules-dir`:
 - `--config` or `-c`:
