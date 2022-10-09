@@ -30,7 +30,7 @@ VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for taxonomic c
 
 Kraken2 database can be downloaded at [Kraken2 Refseq index page](https://benlangmead.github.io/aws-indexes/k2) or built as explained at [official kraken2 github](https://github.com/DerrickWood/kraken2/wiki/Manual#custom-databases).
 
-To connect the Kraken2 database to VirPipe, copy all files under kraken2 database folder into `$VP_DB/kraken2`.
+To connect the Kraken2 database to VirPipe, copy all files under downloaded or built kraken2 database folder into `$VP_DB/kraken2`.
 
 For example,
 ```console
