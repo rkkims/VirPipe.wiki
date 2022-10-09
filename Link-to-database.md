@@ -3,7 +3,7 @@ Some subcommands of VirPipe make use of database file(s) for its running. If it 
 VirPipe looks for every database files under `$VP_DB`, which is an environment variable. Please set the value of `$VP_DB` with the location where database files will be saved. For example:
 
 ```console
-export VP_DB=~/VP_DB # ~ means user's home folder
+export VP_DB=~/VP_DB # '~' means user's home folder
 ```
 
 Keep in mind that this change only applies to the current terminal, if you want to let the change persist for every terminal to be spawned in the future:
