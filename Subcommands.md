@@ -2,3 +2,18 @@ VirPipe has several subcommands that can run independently.
 
 If you want to run all subcommands in a reasonable order, you can do so with subcommand `all`. Every subcommand other than `all` performs single task.
 
+You can find a description and available options for each subcommand on its manual page, which can be found on the side bar of wiki.
+
+In this page, options shared by all or some subcommands are introduced.
+
+# Shared options
+
+- `--x`:
+
+- `--x2`:
+
+- `--prefix`:
+
+- `--outdir`:
+
+- `--platform`:
