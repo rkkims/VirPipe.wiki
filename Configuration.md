@@ -49,3 +49,7 @@ vi /some/location/modified_all.config
 # execute VirPipe command with modified configuration file by feeding its path to the option -c
 virpipe all -c /some/location/modified_all.config ...(other options)
 ```
+
+# Order of precedence (Configuration vs. Command line options)
+
+Most of the variables that can be configured are also can be given by command line options. In every case, a command line option is prioritized over configuration setting.
