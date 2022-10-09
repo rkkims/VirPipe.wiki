@@ -18,5 +18,5 @@
 
 > [polish](https://github.com/KijinKims/VirPipe/wiki/polish)
 
-> [post_assembly](https://github.com/KijinKims/VirPipe/wiki/post_assembly)
+> [postassembly](https://github.com/KijinKims/VirPipe/wiki/postassembly)
 
