@@ -87,3 +87,10 @@ virpipe post_assembly blast --prefix test --x input.fastq --blast-db-name viruse
 or by setting the `blast-db-name` variable of [BLAST configuration file](https://github.com/KijinKims/VirPipe/blob/master/src/virpipe/modules/post_assembly_blast.config) to the dbname you used.
 
 # Taxonomy Database
+VirPipe annotates BLAST result with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R. The default path of taxonomizr database is set as `$VP_DB/taxonomizr/accessionTaxa.sql`.
+
+You can simply download it [here](https://drive.google.com/file/d/1Hbs1Pvuo5gakCrf-NBwCPS3iPNJhQ2vj/view?usp=sharing) and move to the default location.
+```console
+mkdir -p $VP_DB/taxonomizr
+mv accessionTaxa.sql $VP_DB/taxonomizr
+```
