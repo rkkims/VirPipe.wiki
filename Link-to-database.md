@@ -21,7 +21,7 @@ If you want to change a default location itself other than `$VP_DB`, you can do 
 # Reference sequences
 Subcommand `map` requires the reference sequences onto which input reads are mapped.
 
-As a default, VirPipe regards every `.fasta` and `.fa` file in the directory `$VP_DB/references` as a reference. You can put sequences you want to use as a reference into this directory.
+As a default, VirPipe regards every `.fasta` and `.fa` file in the directory `$VP_DB/references` as a reference. Put sequences you want to use as a reference into this directory.
 
 Some alternative ways to add references by giving command line options are described at `map`'s [manual page](https://github.com/KijinKims/VirPipe/wiki/map).
 
