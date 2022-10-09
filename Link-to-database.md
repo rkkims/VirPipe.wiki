@@ -45,6 +45,7 @@ VirPipe runs BLAST as a [post assembly](https://github.com/KijinKims/VirPipe/wik
 As NCBI uploads prebuilt BLAST database to its [ftp server](ftp://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download it and move all files to `$VP_DB/blast`. Then, set `blast_db_name` variable to the prefix of the BLAST database you have downloaded by giving option `--blast-db-name` or [configuration](https://github.com/KijinKims/VirPipe/wiki/Configuration).
 
 Unfortunately, NCBI doesn't provide virus-specific BLAST database except for Betacoronavirus. Instead, you could build new BLAST database with your own sequences. Follow the instructions below:
+
 1. 
 
 # Taxonomy Database
