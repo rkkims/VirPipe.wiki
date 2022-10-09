@@ -16,7 +16,12 @@ echo 'export VP_DB=/another/location/for/database/folder' >> ~/.bash_profile # a
 
 Then, close and reopen the terminal.
 
+If you want to change a default location itself other than `$VP_DB`, you can do it by [configuring the Virpipe](https://github.com/KijinKims/VirPipe/wiki/Configuration).
+
 # Reference sequences
+Subcommand `map` requires the reference sequences onto which input reads are mapped.
+As a default, VirPipe regards every `.fasta` and `.fa` files in the directory `$VP_DB/references`. You can put sequences you want to use as a referenced into this directory.
+Some alternative ways to add references by giving command line options are described at `map`'s [manual page](https://github.com/KijinKims/VirPipe/wiki/map).
 
 # Kraken2 Database
 
