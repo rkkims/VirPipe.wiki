@@ -12,19 +12,19 @@ In this page, the options shared by all or some subcommands are introduced.
 
 - `--x2`:
 
-- `--prefix`:
+- `--prefix` or `-p`:
 
-- `--outdir`:
+- `--outdir` or `-o`:
 
-- `--file-input`:
+- `--file-input` or `-f`:
 
 - `--platform`:
 
-- `--resume`:
+- `--resume` or `-r`:
 
 - `--modules-dir`:
 
-- `--config`:
+- `--config` or `-c`:
 
 - `--with-report`:
 
