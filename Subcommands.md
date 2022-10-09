@@ -8,26 +8,20 @@ In this page, the options shared by all or some subcommands are introduced.
 
 # Shared options
 
+## Required
 - `--x`:
-
-- `--x2`:
-
 - `--prefix` or `-p`:
 
+
+
+## Optional
+- `--x2`:
 - `--outdir` or `-o`:
-
 - `--file-input` or `-f`:
-
 - `--platform`:
-
 - `--resume` or `-r`:
-
 - `--modules-dir`:
-
 - `--config` or `-c`:
-
 - `--with-report`:
-
 - `--with-trace`:
-
 - `--with-timeline`:
