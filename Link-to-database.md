@@ -1,22 +1,30 @@
 Some subcommands of VirPipe make use of database file(s) for its running. If it doesn't exist, VirPipe will stop the execution and raise an error. So, please make sure that you prepare the database and put it in an exact location as described below.
 
-VirPipe looks for every database under the location `$VP_DB`, which is an environment variable. As a default, `$VP_DB` is set with `~/VP_DB`. (`~` means user's home folder) 
+VirPipe looks for every database files under `$VP_DB`, which is an environment variable. Please set the value of `$VP_DB` with the location where database files will be saved. For example:
 
-If you want to set another location as the database folder, you can change the value of `$VP_DB` like below:
+```console
+export VP_DB=~/VP_DB # ~ means user's home folder
+```
+
+Keep in mind that this change only applies to the current terminal, if you want to let the change persist for every terminal to be spawned in the future:
+
+```console
+echo 'export VP_DB=~/VP_DB' >> ~/.bash_profile # or any shell profile file if you are using other than bash
+```
+
+If you don't set any value to `$VP_DB`, VirPipe assumes `$VP_DB` as `~/VP_DB`.
+
+If you want to set another location as the database folder, you can give it to `$VP_DB`:
 
 ```console
 export VP_DB=/another/location/for/database/folder
-```
-
-But keep in mind that this change only applies to the current terminal, if you want to let the change persist:
-
-```console
-echo 'export VP_DB=/another/location/for/database/folder' >> ~/.bash_profile # any shell profile file if you are using other than bash
+# consider below command if you want the effect lasts
+echo 'export VP_DB=/another/location/for/database/folder' >> ~/.bash_profile
 ```
 
 Then, close and reopen the terminal.
 
-If you want to change a default location itself other than `$VP_DB`, you can do it by [configuring the Virpipe](https://github.com/KijinKims/VirPipe/wiki/Configuration).
+If you want to change a default location directly not via environment variable `$VP_DB`, you can do it by [configuring the Virpipe](https://github.com/KijinKims/VirPipe/wiki/Configuration).
 
 # Reference sequences
 Subcommand `map` requires the reference sequences onto which input reads are mapped.
