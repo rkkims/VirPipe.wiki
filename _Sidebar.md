@@ -7,3 +7,14 @@
 > [qc](https://github.com/KijinKims/VirPipe/wiki/qc)
 
 > [map](https://github.com/KijinKims/VirPipe/wiki/map)
+
+> [filter](https://github.com/KijinKims/VirPipe/wiki/filter)
+
+> [tax_classify](https://github.com/KijinKims/VirPipe/wiki/tax_classify)
+
+> [assembly](https://github.com/KijinKims/VirPipe/wiki/assembly)
+
+> [polish](https://github.com/KijinKims/VirPipe/wiki/polish)
+
+> [post_assembly](https://github.com/KijinKims/VirPipe/wiki/post_assembly)
+
