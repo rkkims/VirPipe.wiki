@@ -42,10 +42,48 @@ wget https://genome-idx.s3.amazonaws.com/kraken/k2_viral_xxxxxx.tar.gz && tar -x
 # BLAST Database
 VirPipe runs BLAST as a [post assembly](https://github.com/KijinKims/VirPipe/wiki/post_assembly) analysis. The default location of BLAST database is set as `$VP_DB/blast`.
 
+
+## Download the prebuilt BLAST database
 As NCBI uploads prebuilt BLAST database to its [ftp server](ftp://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download it and move all files to `$VP_DB/blast`. Then, set `blast_db_name` variable to the prefix of the BLAST database you have downloaded by giving option `--blast-db-name` or [configuration](https://github.com/KijinKims/VirPipe/wiki/Configuration).
 
-Unfortunately, NCBI doesn't provide virus-specific BLAST database except for Betacoronavirus. Instead, you could build new BLAST database with your own sequences. Follow the instructions below:
+## Build a new BLAST database
+Unfortunately, NCBI doesn't provide virus-specific BLAST database except for Betacoronavirus. Instead, you could build new BLAST database with your own sequences. In this case, you need to install blast+ locally. Follow the instructions below:
 
-1. 
+0. Install BLAST+ (if you have not done before)
+```console
+conda create -n blast blast && conda activate blast
+```
+
+1. Download accession2taxid from NCBI and uncompress the file
+```console
+# Download can take several minutes
+wget ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/nucl_gb.accession2taxid.gz && tar -xzvf nucl_gb.accession2taxid.gz
+```
+
+2. Parse accession2taxid to make taxidmap
+```console
+sed '1d' nucl_gb.accession2taxid | awk '{print $2" "$3}' > taxidmapfile
+```
+
+3. Collect sequences to be contained in database to one fasta file
+```console
+cat virus_1.fasta virus_2.fasta > viruses.fasta
+```
+
+4. Set database name. This name should be given to VirPipe afterwards, so remember it.
+```
+blast_dbname=viruses
+```
+
+5. Build BLAST database
+```console
+makeblastdb -in viruses.fasta -parse_seqids -taxid_map taxidmapfile -dbtype nucl -out $VP_DB/blast/$blast_dbname
+```
+
+If you successfully complete until the last command, you are done with building BLAST database. You can run the blast by giving the option `--blast-db-name`. For instance:
+```console
+virpipe post_assembly blast --prefix test --x input.fastq --blast-db-name viruses
+```
+or by modifying the [configuration file](https://github.com/KijinKims/VirPipe/blob/master/src/virpipe/modules/post_assembly_blast.config).
 
 # Taxonomy Database
