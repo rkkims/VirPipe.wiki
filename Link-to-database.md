@@ -90,9 +90,9 @@ makeblastdb -in viruses.fasta -parse_seqids -taxid_map taxidmapfile -dbtype nucl
 
 If you successfully complete until the last command, you are done with building BLAST database. You can run the blast by giving the option `--blast-db-name`. For instance:
 ```console
-virpipe post_assembly blast --prefix test --x input.fastq --blast-db-name viruses
+virpipe postassembly blast --prefix test --x input.fastq --blast-db-name viruses
 ```
-or by setting the `blast-db-name` variable of [BLAST configuration file](https://github.com/KijinKims/VirPipe/blob/master/src/virpipe/modules/post_assembly_blast.config) to the dbname you used.
+or by setting the `blast-db-name` variable of [BLAST configuration file](https://github.com/KijinKims/VirPipe/blob/master/src/virpipe/modules/postassembly_blast.config) to the dbname you used.
 
 # Taxonomy Database
 VirPipe annotates BLAST result with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R. The default path of taxonomizr database is set as `$VP_DB/taxonomizr/accessionTaxa.sql`.
