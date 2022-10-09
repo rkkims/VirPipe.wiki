@@ -1,0 +1,4 @@
+# Options
+
+- `--tool`, `-t`:
+- `--reads`:
