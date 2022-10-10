@@ -6,7 +6,7 @@ virpipe map --platform --prefix --x [--ref --file-ref --dir-ref]
 
 The subcommand `map` is for mapping input reads onto given reference sequence(s). Reference(s) can be given by any of three options below. Two or three options can be used together.
 
-# Employed tool
+# Employed tools
 [Minimap2](https://github.com/lh3/minimap2)
 
 [Bamcov](https://github.com/fbreitwieser/bamcov)
