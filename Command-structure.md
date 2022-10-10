@@ -16,7 +16,7 @@ There are options either specific to a subcommand(or subtask) or shared by sever
 
 
 ## Optional
-- `--outdir` or `-o`: (Path) Output directory. All outputs will be made in a directory named after the subcommand producing them under `outdir`. If the given path doesn't exist, it is newly created. If not given, the value of `--prefix` is copied.
+- `--outdir` or `-o`: (Path) Output directory. All outputs will be made in a directory named after the subcommand producing them under `outdir`. If the given path doesn't exist, it is newly created. If not given, output files are generated under the current directory.
 - `--file-input` or `-f`: (Path) Multiple command lines can be executed sequentially by giving a file input. A table in csv or tsv format consists of columns that contains required options(`prefix`,`outdir`,`x`,`x2`, `reads`). Please specify the format by giving the proper extension(`.csv` or `.tsv`).  An example of valid file input:
 ```console
 $cat file_input.csv
