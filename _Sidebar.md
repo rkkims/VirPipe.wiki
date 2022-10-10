@@ -3,6 +3,7 @@
 # [Configuration](https://github.com/KijinKims/VirPipe/wiki/Configuration)
 # [Link to database](https://github.com/KijinKims/VirPipe/wiki/Link-to-database)
 # [Test](https://github.com/KijinKims/VirPipe/wiki/Test)
+# [Command structure](https://github.com/KijinKims/VirPipe/wiki/Command-structure)
 # [Subcommands](https://github.com/KijinKims/VirPipe/wiki/Subcommands)
 > [all](https://github.com/KijinKims/VirPipe/wiki/all)
 
