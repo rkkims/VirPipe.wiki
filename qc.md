@@ -6,7 +6,7 @@ virpipe qc --platform --prefix --x
 
 The subcommand `qc` is for producing quality control report for input reads.
 
-# Employed tool
+# Employed tools
 - Nanopore: [NanoPlot](https://github.com/wdecoster/NanoPlot)
 - Illumina: [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) and [MultiQC](https://multiqc.info/)
 
