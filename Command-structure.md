@@ -2,7 +2,7 @@
 virpipe [subcommand] ([subtask]) —-option1 —-option2 …
 ```
 
-In this page, the options shared by all or some subcommands are introduced.
+The options shared by all or some subcommands are introduced below.
 
 # Shared options
 
