@@ -1,3 +1,14 @@
+```console
+virpipe qc --platform --prefix --x
+```
+- input: input read file in `.fastq` format
+- output: QC report for the input reads
+
+The subcommand `qc` is for producing quality control report for input reads.
+
+# Employed tool
+- Nanopore: [NanoPlot](https://github.com/wdecoster/NanoPlot)
+- Illumina: [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) and [MultiQC](https://multiqc.info/)
 
 # Options
 
