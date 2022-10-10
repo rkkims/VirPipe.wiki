@@ -8,7 +8,9 @@ The subcommand `map` is for mapping input reads onto given reference sequence(s)
 
 # Employed tool
 [Minimap2](https://github.com/lh3/minimap2)
+
 [Bamcov](https://github.com/fbreitwieser/bamcov)
+
 [Qulimap](http://qualimap.conesalab.org/)
 
 # Options
