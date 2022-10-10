@@ -1,1 +1,3 @@
+```console
 virpipe [subcommand] ([subtask]) —-option1 —-option2 …
+```
