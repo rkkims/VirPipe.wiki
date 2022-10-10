@@ -17,16 +17,15 @@ There are options either specific to a subcommand(or subtask) or shared by sever
 
 ## Optional
 - `--outdir` or `-o`: (Path) Output directory. All outputs will be made in a directory named after the subcommand producing them under `outdir`. If the given path doesn't exist, it is newly created. If not given, the value of `--prefix` is copied.
-- `--file-input` or `-f`: (Path) Multiple command lines can be executed sequentially by giving a file input. A table in csv or tsv format consists of columns that contains required options. Please specify the format by giving the proper extension.(`.csv` or `.tsv`) (`prefix`,`outdir`,`x`,`x2`, `reads`) An example of valid file input:
+- `--file-input` or `-f`: (Path) Multiple command lines can be executed sequentially by giving a file input. A table in csv or tsv format consists of columns that contains required options(`prefix`,`outdir`,`x`,`x2`, `reads`). Please specify the format by giving the proper extension(`.csv` or `.tsv`).  An example of valid file input:
 ```console
 $cat file_input.csv
 prefix,x,outdir
 run1,input1.fastq,run1
 run2,input2.fastq,run2
 ```
-
-- `--resume` or `-r`: (Boolean)
-- `--modules-dir`: (Path)
+- `--resume` or `-r`: (Boolean) If a run has completed imperfectly, you can resume it from where your run left off by giving this option with the same command line before.
+- `--modules-dir`: (Path) The directory in which VirPipe wrapper will seek for the nextflow scripts. The default is the virpipe/modules folder under 
 - `--config` or `-c`: (Path)
 - `--with-report`: (Path)
 - `--with-trace`: (Path)
