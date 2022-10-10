@@ -78,7 +78,7 @@ sed '1d' nucl_gb.accession2taxid | awk '{print $2" "$3}' > taxidmapfile
 cat virus_1.fasta virus_2.fasta > viruses.fasta
 ```
 
-4. Set database name. This name should be given to VirPipe afterwards, so remember it.
+4. Set database name. This name should be given to VirPipe afterwards, so please remember it.
 ```
 blast_dbname=viruses
 ```
