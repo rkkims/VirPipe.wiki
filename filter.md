@@ -16,8 +16,7 @@ virpipe filter reads --platform --prefix --x [--illumina-min-read-quality --nano
 # Employed tools
 - Nanopore: [NanoFilt](https://github.com/wdecoster/nanofilt)
 
-- Illumina: [PrinSeq](https://prinseq.sourceforge.net/)
-[Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+- Illumina: [PrinSeq](https://prinseq.sourceforge.net/), [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
 ### Options
 #### Optional
