@@ -25,8 +25,8 @@ run1,input1.fastq,run1
 run2,input2.fastq,run2
 ```
 - `--resume` or `-r`: (Boolean) If a run has completed imperfectly, you can resume it from where your run left off by giving this option with the same command line before.
-- `--modules-dir`: (Path) The directory in which VirPipe wrapper will seek for the nextflow scripts. The default is the virpipe/modules folder under 
-- `--config` or `-c`: (Path)
-- `--with-report`: (Path)
-- `--with-trace`: (Path)
-- `--with-timeline`: (Path)
+- `--modules-dir`: (Path) The directory in which VirPipe wrapper will seek for the nextflow scripts. The default is the virpipe/modules folder under Python [site-packages](https://stackoverflow.com/a/31384640) directory.
+- `--config` or `-c`: (Path) Instead of reinstalling package, you can simply give another configuration by giving a path for new configuration file to this parameter. If not given, it will be looked for at the value path of `--modules-dir`.
+- `--with-report`: (Path) [Nextflow's integrated execution report function](https://www.nextflow.io/docs/latest/tracing.html#execution-report) can be utilized. If a file name given, a HTML report for execution report is generated under the value path of `--outdir`
+- `--with-trace`: (Path) [Nextflow's integrated trace report function](https://www.nextflow.io/docs/latest/tracing.html#trace-report) can be utilized. If a file name given, a HTML report for trace report is generated under the value path of `--outdir`
+- `--with-timeline`: (Path) [Nextflow's integrated timeline report function](https://www.nextflow.io/docs/latest/tracing.html#timeline-report) can be utilized. If a file name given, a HTML report for timeline report is generated under the value path of `--outdir`
