@@ -9,18 +9,25 @@ There are options either specific to a subcommand(or subtask) or shared by sever
 # Shared options
 
 ## Required
-- `--x`: Input file. The type or content of the input file can vary depending on the context.
-- `--x2`: Second input file. This option is only used for Illumina paired-end reads. `--x` for the first fastq file and `--x2` for the second.
-- `--prefix` or `-p`: Run name. All outputs are named with this prefix.
-- `--platform`(choices: `nanopore`, `illumina`) : The platform that was used for a sequencing.
+- `--x`: (Path) Input file. The type or content of the input file can vary depending on the context. This options is required for all kinds of subcommands.
+- `--x2`: (Path) Second input file. This option is only used for Illumina paired-end reads. `--x` for the first fastq file and `--x2` for the second.
+- `--prefix` or `-p`: (String) Run name. All outputs are named with this prefix. This options is required for all kinds of subcommands.
+- `--platform`: (String) The platform that was used for a sequencing. This options is required for the subcommands that behave differently up to the sequencing platform. (choices: `nanopore`, `illumina`)
 
 
 ## Optional
-- `--outdir` or `-o`:
-- `--file-input` or `-f`:
-- `--resume` or `-r`:
-- `--modules-dir`:
-- `--config` or `-c`:
-- `--with-report`:
-- `--with-trace`:
-- `--with-timeline`:
+- `--outdir` or `-o`: (Path) Output directory. All outputs will be made in a directory named after the subcommand producing them under `outdir`. If the given path doesn't exist, it is newly created. If not given, the value of `--prefix` is copied.
+- `--file-input` or `-f`: (Path) Multiple command lines can be executed sequentially by giving a file input. A table in csv or tsv format consists of columns that contains required options. Please specify the format by giving the proper extension.(`.csv` or `.tsv`) (`prefix`,`outdir`,`x`,`x2`, `reads`) An example of valid file input:
+```console
+$cat file_input.csv
+prefix,x,outdir
+run1,input1.fastq,run1
+run2,input2.fastq,run2
+```
+
+- `--resume` or `-r`: (Boolean)
+- `--modules-dir`: (Path)
+- `--config` or `-c`: (Path)
+- `--with-report`: (Path)
+- `--with-trace`: (Path)
+- `--with-timeline`: (Path)
