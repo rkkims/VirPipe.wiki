@@ -1,5 +1,5 @@
 ```console
-virpipe qc --platform --prefix --x
+virpipe qc --platform [nanopore|illumina] --prefix (String) --x (Path)
 ```
 - input: input read file in `.fastq` format
 - output: QC report for the input reads
