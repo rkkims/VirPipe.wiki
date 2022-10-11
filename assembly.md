@@ -2,7 +2,7 @@
 virpipe assembly --platform [nanopore|illumina] --prefix (String) --x (Path) [--tool (flye|megahit|canu|spades)
 ```
 - input: input read file in `.fastq` format
-- output: QC report for the input reads
+- output: FASTA file containing contigs
 
 The subcommand `qc` is for producing quality control report for input reads.
 
