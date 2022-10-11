@@ -8,7 +8,7 @@ The subcommand `filter` is used for filtering various input file that is depende
 
 ## `reads`
 ```console
-virpipe filter reads --platform (String) --prefix (String) --x (Path) [--illumina-min-read-quality (Integer) --nanopore-min-read-quality (Integer) --nanopore-min-read-length (Integer)]
+virpipe filter reads --platform [nanopore|illumina] --prefix (String) --x (Path) [--illumina-min-read-quality (Integer) --nanopore-min-read-quality (Integer) --nanopore-min-read-length (Integer)]
 ```
 - input: input read file in `.fastq` format
 - output: filtered read file in `.fastq` format
@@ -26,7 +26,7 @@ virpipe filter reads --platform (String) --prefix (String) --x (Path) [--illumin
 
 ## `host`
 ```console
-virpipe filter host --platform (String) --prefix (String) --x (Path) --host-genome (Path)
+virpipe filter host --platform [nanopore|illumina] --prefix (String) --x (Path) --host-genome (Path)
 ```
 - input: input read file in `.fastq` format
 - output: host-filtered read file in `.fastq` format
