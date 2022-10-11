@@ -1,5 +1,5 @@
 ```console
-virpipe map --platform --prefix --x [--ref --file-ref --dir-ref]
+virpipe map --platform [nanopore|illumina] --prefix (String) --x (Path) [--ref (Path) --file-ref (Path) --dir-ref (Path)]
 ```
 - input: input read file in `.fastq` format
 - output: bam file containing alignment information, summary of alignment in tsv format
