@@ -21,7 +21,7 @@ virpipe postassembly blast --prefix (String) --x (Path) [--tool (blastn|megablas
 virpipe postassembly zoonosis --prefix (String) --x (Path) [--tool (blastn|megablast) --blast-db-dir (Path) --blast-db-name (String)]
 ```
 - input: FASTA file containing contigs
-- output: blast result files
+- output: zoonotic rank result files
 
 ### Employed tools
 [Zoonotic rank](https://github.com/Nardus/zoonotic_rank), [Prodigal](https://github.com/hyattpd/Prodigal)
