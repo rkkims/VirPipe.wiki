@@ -1,5 +1,5 @@
 ```console
-virpipe report blast --prefix (String) --x (Path) [--taxonomizr-db (racon|medaka)]
+virpipe report blast --prefix (String) --x (Path) [--taxonomizr-db (Path)]
 ```
 - input: BLAST result file
 - output: interactive BLAST result tables
