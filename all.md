@@ -1,3 +1,7 @@
+```console
+virpipe all --platform [nanopore|illumina] --prefix (String) --x (Path) [--host-genome (Path) --assembly-tool (flye|megahit|canu|spades) --skip-qc --skip-filter-reads --skip-filter-host --skip-map --skip-taxclassify --skip-assembly --skip-blast --skip-zoonosis]
+```
+
 `all` subcommand executes all tasks available in VirPipe in a reasonable order.
 
 # Workflow
@@ -8,6 +12,6 @@ Below is the workflow diagram showing what tasks are executed in which order.
 
 # Options
 ## Optional
-- `--host-genome`:
-- `--assembly-tool`:
-- `--skip-*`: (qc, filter-read, host-genome, map, taxclassify, assembly, blast, zoonosis)
+- `--host-genome`: (Path)
+- `--assembly-tool`: (choices: flye, megahit, canu, spades)
+- `--skip-*`: (qc, filter-reads, filter-host, map, taxclassify, assembly, blast, zoonosis)
