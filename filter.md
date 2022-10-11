@@ -32,7 +32,7 @@ virpipe filter host --platform (String) --prefix (String) --x (Path) --host-geno
 - output: host-filtered read file in `.fastq` format
 
 ### Employed tools
-[Minimap2](https://github.com/lh3/minimap2), bedtools(https://bedtools.readthedocs.io/en/latest/), samtools(http://www.htslib.org/)
+[Minimap2](https://github.com/lh3/minimap2), [bedtools](https://bedtools.readthedocs.io/en/latest/), [samtools](http://www.htslib.org/)
 
 ### Options
 #### Required
