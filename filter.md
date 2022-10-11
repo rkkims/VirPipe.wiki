@@ -72,4 +72,4 @@ virpipe filter blast --prefix (String) --x (Path) [`--min-blast-aln-len` (Intege
 - output: filtered BLAST result file
 ### Options
 #### Optional
-- `--min-blast-aln-len`: (int)
+- `--min-blast-aln-len`: (Integer)
