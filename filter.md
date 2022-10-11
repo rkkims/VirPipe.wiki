@@ -8,7 +8,7 @@ The subcommand `filter` is used for filtering various input file that is depende
 
 ## `reads`
 ```console
-virpipe filter reads --platform --prefix --x [--illumina-min-read-quality --nanopore-min-read-quality --nanopore-min-read-length]
+virpipe filter reads --platform (String) --prefix (String) --x (Path) [--illumina-min-read-quality (Integer) --nanopore-min-read-quality (Integer) --nanopore-min-read-length (Integer)]
 ```
 - input: input read file in `.fastq` format
 - output: filtered read file in `.fastq` format
@@ -25,25 +25,51 @@ virpipe filter reads --platform --prefix --x [--illumina-min-read-quality --nano
 - `--nanopore-min-read-length` or `-nl`: (Integer)
 
 ## `host`
+```console
+virpipe filter host --platform (String) --prefix (String) --x (Path) --host-genome (Path)
+```
+- input: input read file in `.fastq` format
+- output: host-filtered read file in `.fastq` format
+
+### Employed tools
+[Minimap2](https://github.com/lh3/minimap2), bedtools(https://bedtools.readthedocs.io/en/latest/), samtools(http://www.htslib.org/)
 
 ### Options
 #### Required
-- `--host-genome`:
+- `--host-genome`: (Path)
 
 ## `map`
+```console
+virpipe filter map --prefix (String) --x (Path) [--min-map-out-avg-dep (Float)]
+```
+- input: map result file in `.tsv` from [map](https://github.com/KijinKims/VirPipe/wiki/map) subcommand
+- output: filtered `.tsv` file
 
 ### Options
 #### Optional
-- `--min-map-out-avg-dep` or `-dep`:
+- `--min-map-out-avg-dep` or `-dep`: (Float, default=1.0)
 
 ## `contigs`
+```console
+virpipe filter contigs --prefix (String) --x (Path) [`--min-contig-length` (Integer)]
+```
+- input: FASTA file containing contigs
+- output: FASTA file containing filtered contigs
+
+### Employed tools
+[bbmap](https://jgi.doe.gov/data-and-tools/software-tools/bbtools/bb-tools-user-guide/bbmap-guide/)
+
 
 ### Options
 #### Optional
-- `--min-contig-length` or `-l`:
+- `--min-contig-length` or `-l`: (Integer)
 
 ## `blast`
-
+```console
+virpipe filter blast --prefix (String) --x (Path) [`--min-blast-aln-len` (Integer)]
+```
+- input: BLAST result file
+- output: filtered BLAST result file
 ### Options
 #### Optional
-- `min-blast-aln-len`:
+- `--min-blast-aln-len`: (int)
