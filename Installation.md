@@ -23,7 +23,7 @@ You need to clone the [VirPipe git repository](https://github.com/KijinKims/virp
 You can clone the repo by typing
 
 ```console
-git clone https://github.com/KijinKims/virpipe
+git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe
 ```
 
