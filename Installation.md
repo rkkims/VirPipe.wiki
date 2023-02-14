@@ -1,6 +1,6 @@
 NOTE! VirPipe is intended to run on **Linux**. It is highly likely not to run on other OS.
 
-The requirements of VirPipe are [Git](https://git-scm.com), [Conda](https://conda.io) and [Docker](https://www.docker.com).
+The requirements of VirPipe are [Git](https://git-scm.com), [Docker](https://www.docker.com) and [Git LFS](https://git-lfs.com/)(Only for zoonotic rank).
 
 The installation of VirPipe consists of the steps as follows:
 
