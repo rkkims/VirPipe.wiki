@@ -18,7 +18,7 @@ Each step only has very few commands to execute. You could make it just by follo
 
 # Clone the git repository <a name="clone"></a>
 
-You need to clone the [VirPipe git repository](https://github.com/KijinKims/virpipe) to install it. There is no pre-compiled Python package at package distribution repository such as PyPI yet.
+You need to clone the [VirPipe git repository](https://github.com/KijinKims/virpipe) to install it.
 
 You can clone the repo by typing
 
