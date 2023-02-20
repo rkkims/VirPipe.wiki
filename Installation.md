@@ -10,9 +10,9 @@ The installation of VirPipe consists of the steps as follows:
 
 [Create the Conda environment](#conda)
 
-[Configure and build a Python package](#package)
+[Download databases](#database)
 
-[Link to databases](#database)
+[Install python wrapper with package manager](#wrapper)
 
 Each step only has very few commands to execute. You could make it just by following the instructions as described here.
 
@@ -61,20 +61,15 @@ docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -
 # Download databases <a name="database"></a>
 For user's convenience, VirPipe periodically uploads ready-made databases to [Zenodo](https://zenodo.org/record/7639032).
 
-# Configure and build a Python package <a name="package"></a>
+# Install python wrapper with package manager <a name="wrapper"></a>
 
-The ability to be configured with ease is another feature of VirPipe.
-
-How to configure the Pipeline is described at [Configuration](https://github.com/KijinKims/VirPipe/wiki/Configuration) page. If you are okay with a default configuration, you can skip it.
-
-VirPipe is installed by moving [Nextflow](https://www.nextflow.io) scripts that actually contains the workflow for analyses under Python [site-packages](https://stackoverflow.com/a/31384640) directory. When it runs, compiled Python wrapper code executes the proper Nextflow script.
-In practice, [sdist](https://docs.python.org/3/distutils/sourcedist.html) option of setuptools let VirPipe's package include the Nextflow scripts.
-
-This step can be done simply by executing the shell script 'install.sh' under src folder.
-
-**Note! don't forget to switch to the Conda environment to** `virpipe` **(or other environment where you want to install VirPipe).**
+## pip
 ```console
+pip install VirPipe==1.0
+```
+
+## conda
+```console
+conda create -n virpipe -c skkujin virpipe
 conda activate virpipe
-cd src
-sh install.sh
 ```
