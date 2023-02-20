@@ -6,11 +6,11 @@ The installation of VirPipe consists of the steps as follows:
 
 [Clone the git repository](#clone)
 
+[Build Docker image](#docker)
+
 [Create the Conda environment](#conda)
 
 [Configure and build a Python package](#package)
-
-[Download Docker containers](#docker)
 
 [Link to databases](#database)
 
@@ -27,20 +27,31 @@ git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe
 ```
 
-or if you already cloned it before but want to update it
+If Git LFS is installed on your computer, large files used by zoonotic rank will be cloned too. (About 720MB) If you won't use zoonotic rank, you don't need to clone them and can circumvent it by the command below.
+```console
+GIT_LFS_SKIP_SMUDGE=1 git clone --recurse-submodules https://github.com/KijinKims/virpipe
+```
+
+If you already cloned it before but want to update it
 
 ```console
 git fetch
 git pull origin master
 ```
 
-# Create the Conda environment <a name="conda"></a>
+# Build Docker image <a name="docker"></a>
 
-Even though most of the component programs can be installed by [downloading Docker containers via Dockerhub](#docker), some programs need to be installed locally via Conda.
-
+**Note! Docker should be installed and the user must have a permission to access Docker. You can test the installation with [hello-world official image](https://hub.docker.com/_/hello-world).
 ```console
-conda create -f environment.yml
+docker run hello-world
 ```
+
+If you already installed it but don't have access to Docker, try the command below.**
+```console
+newgrp docker
+```
+
+
 
 # Configure and build a Python package <a name="package"></a>
 
@@ -58,20 +69,6 @@ This step can be done simply by executing the shell script 'install.sh' under sr
 conda activate virpipe
 cd src
 sh install.sh
-```
-
-# Download Docker containers <a name="docker"></a>
-
-[Docker](https://www.docker.com) container technologies allows us to avoid installing many component programs, which could cause conflicts between programs that necessitates some resources to resolve them.
-
-**Note! Docker should be installed and the user must have a permission to access Docker. If you already installed it but don't have access, try the command below.**
-```console
-newgrp docker
-```
-VirPipe utilizes Docker images uploaded at [Dockerhub](https://hub.docker.com).  You can easily download them by executing a shell script.
-```console
-cd ..
-sh docker_pull_list_of_images.sh docker_images.list
 ```
 
 # Link to databases <a name="database"></a>
