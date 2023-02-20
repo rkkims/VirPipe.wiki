@@ -51,7 +51,15 @@ If you already installed it but don't have access to Docker, try the command bel
 newgrp docker
 ```
 
+VirPipe consists of docker container and a wrapper program that forward the parameters to the container. Docker image should be built and the containers instantiated from this image will work as workspaces that everything will happen. You can build the image with the commands below.
 
+```console
+cd build_image
+docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) .
+```
+
+# Download databases <a name="database"></a>
+For user's convenience, VirPipe periodically uploads ready-made databases to Zenodo.
 
 # Configure and build a Python package <a name="package"></a>
 
@@ -70,6 +78,3 @@ conda activate virpipe
 cd src
 sh install.sh
 ```
-
-# Link to databases <a name="database"></a>
-Please refer to [Link to databases](https://github.com/KijinKims/VirPipe/wiki/Link-to-database).
