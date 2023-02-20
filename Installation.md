@@ -59,7 +59,7 @@ docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -
 ```
 
 # Download databases <a name="database"></a>
-For user's convenience, VirPipe periodically uploads ready-made databases to Zenodo.
+For user's convenience, VirPipe periodically uploads ready-made databases to [Zenodo](https://zenodo.org/record/7639032).
 
 # Configure and build a Python package <a name="package"></a>
 
