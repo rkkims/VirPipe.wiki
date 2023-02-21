@@ -89,8 +89,8 @@ The current list of databases is shown below.
 | Kraken2 | 0.4 | 0.5 | Refseq_viral |
 | BLAST | 0.1 | 0.1 | Refseq_viral |
 | Centrifuge | 0.1 | 0.2 | Refseq_viral |
-| Taxonomizr | 6.5 | 38 | All |
-| Total | 7.3 | 38.9 | |
+| Taxonomizr | 6.5 | 36 | All |
+| Total | 7.3 | 36.9 | |
 
 # Install python wrapper<a name="wrapper"></a>
 
