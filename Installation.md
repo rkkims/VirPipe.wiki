@@ -67,14 +67,14 @@ However, from the experience, manual download through a browser is faster and mo
 
 [VirPipe databases at Zenodo](https://zenodo.org/record/7639032)
 
-[Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20220908.tar.gz)
+[Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20221209.tar.gz)
 
 The current list of databases is shown below.
 | Name | Compressed size (GB) | Decompressed size (GB) | Included taxons |
 |---|---|---|---|
-| Kraken2 | 0.4 | 0.5 | Viral |
+| Kraken2 | 0.4 | 0.5 | Refseq_viral |
 | BLAST | 0.1 |  | Refseq_viral |
-| Centrifuge | 0.1 |  | Viral |
+| Centrifuge | 0.1 |  | Refseq_viral |
 | Taxonomizr | 6.5 | 38 | All |
 
 # Install python wrapper<a name="wrapper"></a>
