@@ -2,6 +2,18 @@ NOTE! VirPipe is intended to run on **Linux** and **Mac OS**. It is highly likel
 
 The requirements of VirPipe are Conda, [Git](https://git-scm.com), [Docker](https://www.docker.com) and [Git LFS](https://git-lfs.com/)(Only for zoonotic rank).
 
+# Quick Start
+
+'''console
+git clone --recurse-submodules https://github.com/KijinKims/virpipe
+cd virpipe/build_image
+docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr
+cd ..
+sh download_database.sh # can take several hours
+conda create -n virpipe -c skkujin virpipe
+conda activate virpipe
+```
+
 The installation of VirPipe consists of the steps as follows:
 
 [Clone the git repository](#clone)
