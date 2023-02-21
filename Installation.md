@@ -10,7 +10,8 @@ cd virpipe/build_image
 docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr. recommend to download databases while building.
 cd ..
 sh download_database.sh # can take several hours
-conda create -c skkujin virpipe
+conda create -n virpipe -c skkujin virpipe
+conda activate virpipe
 ```
 
 # Overview 
@@ -97,5 +98,6 @@ Even though the built docker image can be used directly, a python wrapper is pro
 The wrapper can be installed simply with conda package manager.
 
 ```console
-conda install -c skkujin virpipe
+conda create -n virpipe -c skkujin virpipe
+conda activate virpipe
 ```
