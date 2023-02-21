@@ -13,7 +13,7 @@
 
 > [classify-taxonomy](https://github.com/KijinKims/VirPipe/wiki/classify-taxonomy)
 
-> [assembly](https://github.com/KijinKims/VirPipe/wiki/assembly)
+> [assemble](https://github.com/KijinKims/VirPipe/wiki/assemble)
 
 > [polish](https://github.com/KijinKims/VirPipe/wiki/polish)
 
