@@ -77,7 +77,7 @@ The current list of databases is shown below as a table.
 | Centrifuge | 0.1 |  | Viral |
 | Taxonomizr | 6.5 | 38 | All |
 
-# Install python wrapper with package manager <a name="wrapper"></a>
+# Install python wrapper<a name="wrapper"></a>
 
 ## conda
 ```console
