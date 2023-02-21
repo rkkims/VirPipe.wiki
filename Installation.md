@@ -64,7 +64,9 @@ For user's convenience, VirPipe periodically uploads ready-made databases to [Ze
 sh download_database.sh
 ```
 However, from the experience, manual download through a browser is faster and more stable. So you could do it manually via the links below, if the script above doesn't work well.
+
 [VirPipe databases at Zenodo](https://zenodo.org/record/7639032)
+
 [Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20220908.tar.gz)
 
 The current list of databases is shown below as a table.
