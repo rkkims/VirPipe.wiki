@@ -7,7 +7,7 @@ The requirements of VirPipe are [Conda](https://docs.conda.io/en/latest/), [Git]
 ```console
 git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe/build_image
-docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr. recommend to download databases while building.
+docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr. recommend downloading databases while building.
 cd ..
 sh download_database.sh # can take several hours
 conda create -n virpipe -c skkujin virpipe
@@ -34,14 +34,14 @@ Each step only has very few commands to execute. You could make it just by follo
 
 You need to clone the [VirPipe git repository](https://github.com/KijinKims/virpipe) to install it.
 
-You can clone the repo by typing
+You can clone the repo by typing the commands below.
 
 ```console
 git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe
 ```
 
-If Git LFS is installed on your computer, large files used by zoonotic rank will be cloned too. (About 40MB) If you won't use zoonotic rank, you can simply omit the `--recurse-submodules` option.
+If Git LFS is installed on your computer, large files used by zoonotic rank will be cloned too. (About 40MB) If you don't use zoonotic rank, you can simply omit the `--recurse-submodules` option.
 ```console
 git clone https://github.com/KijinKims/virpipe
 ```
@@ -55,17 +55,17 @@ git pull origin master
 
 # Build Docker image <a name="docker"></a>
 
-Note! Docker should be installed and the user must have a permission to access Docker. You can test the installation with [hello-world official image](https://hub.docker.com/_/hello-world).
+Note! Docker should be installed, and the user must have permission to access Docker. You can test the installation with [hello-world official image](https://hub.docker.com/_/hello-world).
 ```console
 docker run hello-world
 ```
 
-If you already installed it but don't have access to Docker, try the command below.
+If you have already installed it but can't access Docker, try the command below.
 ```console
 newgrp docker
 ```
 
-VirPipe consists of docker container and a wrapper program that forward the parameters to the container. Docker image should be built and the containers instantiated from this image will work as workspaces that every task will be done. You can build the image with the commands below.
+VirPipe consists of a docker container and a wrapper program that forward the parameters to the container. Docker image should be built, and the containers instantiated from this image will work as workspaces where every task will be done. You can build the image with the commands below.
 
 ```console
 cd build_image
@@ -73,11 +73,11 @@ docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -
 ```
 
 # Download databases <a name="database"></a>
-For user's convenience, we periodically upload ready-made databases to [Zenodo](https://zenodo.org). You could download it by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh) in the home folder of cloned repository.
+For user convenience, we periodically upload ready-made databases to [Zenodo](https://zenodo.org). You could download it by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh) in the home folder of the cloned repository.
 ```console
 sh download_database.sh
 ```
-However, from the experience, manual download through a browser is faster and more stable. So you could do it manually via the links below, if the script above doesn't work well.
+However, from experience, manual download through a browser is faster and more stable. So you could do it manually via the links below if the script above doesn't work well.
 
 [VirPipe databases at Zenodo](https://zenodo.org/record/7639032)
 
