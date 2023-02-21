@@ -1,5 +1,5 @@
-VirPipe is a workflow template that can be used for generating a virus sequence detection pipeline with a customized virus sequence database. The produced pipeline consists of three main analysis branches: Reference mapping, Taxonomic classification and De novo assembly.
-The intended purpose of this program is to enable users to produce ready-made pipelines with a customized database via a user-friendly interface.
+VirPipe is a virus sequence detection pipeline with a customized virus sequence database. The pipeline consists of three main analysis branches: Reference mapping, Taxonomic classification and De novo assembly.
+The intended purpose of this program is to enable users to produce ready-made pipelines via a user-friendly interface.
 
 Virpipe's features are as follows:
 1. Nanopore Sequencing input supported &mdash; In light of the current trend that Nanopore Sequencing gains more popularity in the field of virus detection, VirPipe can analyze Nanopore data as well as Illumina paired-end data.
