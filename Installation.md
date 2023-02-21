@@ -12,7 +12,7 @@ The installation of VirPipe consists of the steps as follows:
 
 [Download databases](#database)
 
-[Install python wrapper with package manager](#wrapper)
+[Install python wrapper](#wrapper)
 
 Each step only has very few commands to execute. You could make it just by following the instructions as described here.
 
@@ -78,11 +78,6 @@ The current list of databases is shown below as a table.
 | Taxonomizr | 6.5 | 38 | All |
 
 # Install python wrapper with package manager <a name="wrapper"></a>
-
-## pip
-```console
-pip install VirPipe==1.0
-```
 
 ## conda
 ```console
