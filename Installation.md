@@ -41,7 +41,7 @@ git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe
 ```
 
-If Git LFS is installed on your computer, large files used by zoonotic rank will be cloned too. (About 720MB) If you won't use zoonotic rank, you can simply omit the `--recurse-submodules` option.
+If Git LFS is installed on your computer, large files used by zoonotic rank will be cloned too. (About 40MB) If you won't use zoonotic rank, you can simply omit the `--recurse-submodules` option.
 ```console
 git clone https://github.com/KijinKims/virpipe
 ```
