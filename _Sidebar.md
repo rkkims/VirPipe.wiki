@@ -1,7 +1,7 @@
 # [Home](https://github.com/KijinKims/VirPipe/wiki)
 # [Installation](https://github.com/KijinKims/VirPipe/wiki/Installation)
 # [Test](https://github.com/KijinKims/VirPipe/wiki/Test)
-# [Custom database](https://github.com/KijinKims/VirPipe/wiki/Custom-database)
+# [Custom databases](https://github.com/KijinKims/VirPipe/wiki/Custom-databases)
 # [Reproducing sample results](https://github.com/KijinKims/VirPipe/wiki/Reproducing-sample-results)
 # [Command structure](https://github.com/KijinKims/VirPipe/wiki/Command-structure)
 # [Subcommands](https://github.com/KijinKims/VirPipe/wiki/Subcommands)
