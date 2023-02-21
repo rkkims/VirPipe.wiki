@@ -98,6 +98,5 @@ Even though the built docker image can be used directly, a python wrapper is pro
 The wrapper can be installed simply with conda package manager.
 
 ```console
-conda create -n virpipe -c skkujin virpipe
-conda activate virpipe
+conda install -c skkujin virpipe
 ```
