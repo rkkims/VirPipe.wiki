@@ -69,7 +69,7 @@ However, from the experience, manual download through a browser is faster and mo
 
 [Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20220908.tar.gz)
 
-The current list of databases is shown below as a table.
+The current list of databases is shown below.
 | Name | Compressed size (GB) | Decompressed size (GB) | Included taxons |
 |---|---|---|---|
 | Kraken2 | 0.4 | 0.5 | Viral |
