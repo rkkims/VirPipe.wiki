@@ -7,7 +7,7 @@ The requirements of VirPipe are [Conda](https://docs.conda.io/en/latest/), [Git]
 ```console
 git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe/build_image
-docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr
+docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr. recommend to download databases while building.
 cd ..
 sh download_database.sh # can take several hours
 conda create -n virpipe -c skkujin virpipe
