@@ -73,7 +73,7 @@ The current list of databases is shown below.
 | Name | Compressed size (GB) | Decompressed size (GB) | Included taxons |
 |---|---|---|---|
 | Kraken2 | 0.4 | 0.5 | Refseq_viral |
-| BLAST | 0.1 |  | Refseq_viral |
+| BLAST | 0.1 | 0.1 | Refseq_viral |
 | Centrifuge | 0.1 |  | Refseq_viral |
 | Taxonomizr | 6.5 | 38 | All |
 
