@@ -59,7 +59,7 @@ docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -
 ```
 
 # Download databases <a name="database"></a>
-For user's convenience, VirPipe periodically uploads ready-made databases to [Zenodo](https://zenodo.org). You could download it by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh).
+For user's convenience, VirPipe periodically uploads ready-made databases to [Zenodo](https://zenodo.org). You could download it by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh) in the home folder of cloned repository.
 ```console
 sh download_database.sh
 ```
