@@ -11,7 +11,7 @@
 
 > [map](https://github.com/KijinKims/VirPipe/wiki/map)
 
-> [taxclassify](https://github.com/KijinKims/VirPipe/wiki/taxclassify)
+> [classify-taxonomy](https://github.com/KijinKims/VirPipe/wiki/classify-taxonomy)
 
 > [assembly](https://github.com/KijinKims/VirPipe/wiki/assembly)
 
