@@ -17,6 +17,6 @@
 
 > [polish](https://github.com/KijinKims/VirPipe/wiki/polish)
 
-> [postassembly](https://github.com/KijinKims/VirPipe/wiki/postassembly)
+> [blast](https://github.com/KijinKims/VirPipe/wiki/blast)
 
-> [report](https://github.com/KijinKims/VirPipe/wiki/report)
+> [zoonotic-rank](https://github.com/KijinKims/VirPipe/wiki/report)
