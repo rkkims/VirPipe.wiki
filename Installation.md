@@ -51,7 +51,7 @@ If you already installed it but don't have access to Docker, try the command bel
 newgrp docker
 ```
 
-VirPipe consists of docker container and a wrapper program that forward the parameters to the container. Docker image should be built and the containers instantiated from this image will work as workspaces that everything will happen. You can build the image with the commands below.
+VirPipe consists of docker container and a wrapper program that forward the parameters to the container. Docker image should be built and the containers instantiated from this image will work as workspaces that every task will be done. You can build the image with the commands below.
 
 ```console
 cd build_image
