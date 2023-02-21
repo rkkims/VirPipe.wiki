@@ -59,7 +59,21 @@ docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -
 ```
 
 # Download databases <a name="database"></a>
-For user's convenience, VirPipe periodically uploads ready-made databases to [Zenodo](https://zenodo.org/record/7639032).
+For user's convenience, VirPipe periodically uploads ready-made databases to [Zenodo](https://zenodo.org). You could download it by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh).
+```console
+sh download_database.sh
+```
+However, from the experience, manual download through a browser is faster and more stable. So you could do it manually via the links below, if the script above doesn't work well.
+[VirPipe databases at Zenodo](https://zenodo.org/record/7639032)
+[Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20220908.tar.gz)
+
+The current list of databases is shown below as a table.
+| Name | Compressed size (GB) | Decompressed size (GB) | Included taxons |
+|---|---|---|---|
+| Kraken2 | 0.4 | 0.5 | Viral |
+| BLAST | 0.1 |  | Refseq_viral |
+| Centrifuge | 0.1 |  | Viral |
+| Taxonomizr | 6.5 | 38 | All |
 
 # Install python wrapper with package manager <a name="wrapper"></a>
 
