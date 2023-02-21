@@ -19,4 +19,4 @@
 
 > [blast](https://github.com/KijinKims/VirPipe/wiki/blast)
 
-> [zoonotic-rank](https://github.com/KijinKims/VirPipe/wiki/report)
+> [zoonotic-rank](https://github.com/KijinKims/VirPipe/wiki/zoonotic-rank)
