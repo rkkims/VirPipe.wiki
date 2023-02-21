@@ -79,6 +79,9 @@ The current list of databases is shown below as a table.
 
 # Install python wrapper<a name="wrapper"></a>
 
+Even though the built docker image can be used directly, a python wrapper is provided for its easier use.
+The wrapper can be installed simply with conda package manager.
+
 ## conda
 ```console
 conda create -n virpipe -c skkujin virpipe
