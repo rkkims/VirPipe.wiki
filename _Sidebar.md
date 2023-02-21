@@ -9,6 +9,8 @@
 
 > [qc](https://github.com/KijinKims/VirPipe/wiki/qc)
 
+> [preprocess](https://github.com/KijinKims/VirPipe/wiki/preprocess)
+
 > [map](https://github.com/KijinKims/VirPipe/wiki/map)
 
 > [classify-taxonomy](https://github.com/KijinKims/VirPipe/wiki/classify-taxonomy)
