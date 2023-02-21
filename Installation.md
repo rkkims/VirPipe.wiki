@@ -4,7 +4,7 @@ The requirements of VirPipe are Conda, [Git](https://git-scm.com), [Docker](http
 
 # Quick Start
 
-'''console
+```console
 git clone --recurse-submodules https://github.com/KijinKims/virpipe
 cd virpipe/build_image
 docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -g) . # can take ~1hr
