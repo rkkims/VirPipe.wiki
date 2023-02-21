@@ -41,12 +41,12 @@ git pull origin master
 
 # Build Docker image <a name="docker"></a>
 
-**Note! Docker should be installed and the user must have a permission to access Docker. You can test the installation with [hello-world official image](https://hub.docker.com/_/hello-world).
+Note! Docker should be installed and the user must have a permission to access Docker. You can test the installation with [hello-world official image](https://hub.docker.com/_/hello-world).
 ```console
 docker run hello-world
 ```
 
-If you already installed it but don't have access to Docker, try the command below.**
+If you already installed it but don't have access to Docker, try the command below.
 ```console
 newgrp docker
 ```
