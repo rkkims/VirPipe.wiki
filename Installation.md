@@ -101,3 +101,5 @@ The wrapper can be installed simply with conda package manager.
 conda create -n virpipe -c skkujin virpipe
 conda activate virpipe
 ```
+
+If you completed every step, [you could test your installation]().
