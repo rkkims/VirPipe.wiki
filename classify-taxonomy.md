@@ -14,5 +14,6 @@ virpipe classify-taxonomy --image IMAGE --prefix PREFIX \
 - [Krona](https://github.com/marbl/Krona), [MetaComp](https://github.com/seninp-bioinfo/MetaComp)
 
 # Options
-## Optional
-- `--kraken2-db`: (Path)
+- `--kraken2-confidence-threshold`: (Float, default 0.1) 
+- `--kraken2-db`: (Directory) 
+- `--centrifuge-db `: (Path) 
