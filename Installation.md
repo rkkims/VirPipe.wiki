@@ -65,7 +65,7 @@ Try the command below if you have already installed Docker but can't access it.
 newgrp docker
 ```
 
-VirPipe consists of a docker container and a wrapper program that forwards the parameters to the nextflow scripts contained in the container. A docker image should be built, and the containers instantiated from this image will work as workspaces where every task will be done. You can build the image with the commands below.
+VirPipe consists of a docker container and a wrapper program that forwards the parameters to the nextflow scripts contained in the container. A docker image should be built, and the containers instantiated from this image will work as workspaces where every task will be done. You can build the image with the commands below. This step can take up to 1hr.
 
 ```console
 cd build_image
