@@ -6,7 +6,7 @@ The task `preprocess` is for filtering input reads depending on their quality or
 
 # Employed tools
 - Nanopore: [Nanofilt](https://github.com/wdecoster/nanofilt)
-- Illumina: [PrinSeq](https://prinseq.sourceforge.net/) and [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+- Illumina: [PrinSeq](https://prinseq.sourceforge.net/), [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
 # Options
 - `--illumina-min-read-quality`: (Int, default 8) For nanopore reads, the threshold for quality filtering.
