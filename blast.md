@@ -7,7 +7,7 @@ virpipe blast --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 ```
 
 ### Employed tools
-[BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), Taxonomizr
+[BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), [taxonomizr](https://github.com/sherrillmix/taxonomizr)
 
 ### Options
 - `--tool` or `-t`: (choices: blastn, megablast)
