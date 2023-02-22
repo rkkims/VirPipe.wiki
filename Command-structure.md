@@ -9,7 +9,7 @@ Options are either shared by several tasks or specific to a task. On this page, 
 # Shared options
 
 ## Required
-- `--image`: (String) The name of the Docker image from which a container for running will be instantiated. If you follow the installation step without modifying the image name, it will always be `virpipe`.
+- `--image` or `-i`: (String) The name of the Docker image from which a container for running will be instantiated. If you follow the installation step without modifying the image name, it will always be `virpipe`.
 - `--fastq`: (File) Input fastq file.
 - `--fastq2`: (File) Second input file. This option is only used for Illumina paired-end reads. `--fastq` for the first fastq file and `--fastq2` for the second.
 - `--fasta`: (File) Input fasta file.
