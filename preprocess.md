@@ -1,5 +1,10 @@
 ```console
-virpipe preprocess --image IMAGE --prefix PREFIX [--outdir OUTDIR] [--resume] --platform [{illumina,nanopore}] --fastq FASTQ [--fastq2 FASTQ2] [--illumina-min-read-quality 8] [--nanopore-min-read-quality 8] [--nanopore-min-read-length 200]
+virpipe preprocess --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
+                          [--resume] --platform [{illumina,nanopore}] \
+                          --fastq FASTQ [--fastq2 FASTQ2] \
+                          [--illumina-min-read-quality 8] \
+                          [--nanopore-min-read-quality 8] \
+                          [--nanopore-min-read-length 200]
 ```
 
 The task `preprocess` is for filtering input reads depending on their quality or read length and trimming adapter sequences.
