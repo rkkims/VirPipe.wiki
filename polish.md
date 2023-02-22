@@ -1,5 +1,6 @@
 ```console
-virpipe polish --prefix (String) --x (Path) --reads (Path) [--tool (racon|medaka)]
+virpipe polish --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
+                      [--resume] --fasta FASTA --reads READS
 ```
 - input: FASTA file containing contigs
 - output: FASTA file containing polished contigs
