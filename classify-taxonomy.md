@@ -17,4 +17,4 @@ The task `classify-taxonomy` is
 # Options
 - `--kraken2-confidence-threshold`: (Float, default 0.1) 
 - `--kraken2-db`: (Directory) 
-- `--centrifuge-db `: (Path) 
+- `--centrifuge-db`: (Path) 
