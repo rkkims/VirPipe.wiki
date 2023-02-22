@@ -1,8 +1,12 @@
 ```console
-virpipe taxclassify --platform [nanopore|illumina] --prefix (String) --x (Path) [--kraken2-db (Path) ]
+virpipe classify-taxonomy --image IMAGE --prefix PREFIX \
+                                 [--outdir OUTDIR] [--resume] \
+                                 --platform [{illumina,nanopore}] \
+                                 --fastq FASTQ [--fastq2 FASTQ2] \
+                                 [--kraken2-confidence-threshold 0.1] \
+                                 [--kraken2-db [KRAKEN2_DB]] \
+                                 [--centrifuge-db [CENTRIFUGE_DB]]
 ```
-
-
 
 # Employed tools
 - Nanopore: [Centrifuge](https://ccb.jhu.edu/software/centrifuge/)
