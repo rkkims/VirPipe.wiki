@@ -9,7 +9,7 @@ virpipe classify-taxonomy --image IMAGE --prefix PREFIX \
 ```
 The task `classify-taxonomy` is 
 
-# Employed tools
+# Used tools
 - Nanopore: [Centrifuge](https://ccb.jhu.edu/software/centrifuge/)
 - Illumina: [Kraken2](https://ccb.jhu.edu/software/kraken2/)
 - [Krona](https://github.com/marbl/Krona), [MetaComp](https://github.com/seninp-bioinfo/MetaComp)
