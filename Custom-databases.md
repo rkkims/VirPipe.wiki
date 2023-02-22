@@ -1,6 +1,9 @@
 [Kraken2 Database](#kraken)
+
 [Centrifuge Database](#centrifuge)
+
 [BLAST Database](#blast)
+
 [Taxonomy Database](#taxonomy)
 
 # Kraken2 Database <a name="kraken"></a>
