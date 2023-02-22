@@ -20,7 +20,7 @@ Some prebuilt centrifuge databases can be downloaded at the [program's homepage]
 VirPipe runs [BLAST](https://blast.ncbi.nlm.nih.gov/) as a post-assembly analysis. 
 
 ## Download the prebuilt BLAST database
-As NCBI uploads the prebuilt BLAST databases to its [ftp server](https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download whichever you want.
+As NCBI uploads the prebuilt BLAST databases to its [ftp server](https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download whichever database you want to deploy.
 
 ## Build a new BLAST database
 Instead, you could build new BLAST database with your own sequences. In this case, you need to install blast+ locally. Follow the instructions below:
