@@ -1,11 +1,13 @@
 ```console
-virpipe postassembly blast --prefix (String) --x (Path) [--tool (blastn|megablast) --blast-db-dir (Path) --blast-db-name (String)]
+virpipe blast --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
+                     [--resume] --fasta FASTA \
+                     --blast-db [BLAST_DB] [--min-evalue 1.0e-5] \
+                     [--min-blast-aln-len 100 \
+                     --taxonomizr-db [TAXONOMIZR_DB]
 ```
-- input: FASTA file containing contigs
-- output: blast result files
 
 ### Employed tools
-[BLAST](https://www.ncbi.nlm.nih.gov/BLAST/)
+[BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), Taxonomizr
 
 ### Options
 - `--tool` or `-t`: (choices: blastn, megablast)
