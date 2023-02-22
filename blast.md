@@ -12,6 +12,7 @@ The task `blast` is for
 [BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), [taxonomizr](https://github.com/sherrillmix/taxonomizr)
 
 # Options
-- `--tool` or `-t`: (choices: blastn, megablast)
-- `--blast-db-dir` or `-d`: (Path)
-- `--blast-db-name` or `-n`: (String)
+- `--blast-db`: (Path)
+- `--min-evalue`: (String, default 1.0e-5)
+- `--min-blast-aln-len`: (Int, default 100)
+- `--taxonomizr-db`: (File)
