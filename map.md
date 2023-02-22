@@ -12,4 +12,4 @@ The task `map` is for mapping input reads onto given reference sequence(s). Refe
 # Options
 - `--ref`: (File) Reference sequence(s) in FASTA format. Multiple files can be given by delimiting them with a blank. For example, `--ref virus1.fasta virus2.fasta`
 - `--dir-ref`: (Directory) Reference sequence(s) given as a directory. All `.fasta` and `.fa` files under this directory will be given as references.
-- `--min-avg-cov`: (Float, default 1.0) VirPipe filters mapping summary for each reference with the value in 'AVG_COV' column. The value for this option is used as a threshold. 'AVG_COV' is calculated by dividing *the sum of the number of bases of all mapped reads* by *the length of reference sequence*.
+- `--min-avg-cov`: (Float, default 1.0) VirPipe filters mapping summary for each reference with the value in 'AVG_COV'(average coverage) column. The value for this option is used as a threshold. 'AVG_COV' is calculated by dividing *the sum of the number of bases of all mapped reads* by *the length of reference sequence*.
