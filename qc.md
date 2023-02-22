@@ -6,7 +6,7 @@ The task `qc` is for producing a quality control report for input reads.
 
 # Employed tools
 - Nanopore: [NanoPlot](https://github.com/wdecoster/NanoPlot)
-- Illumina: [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) and [MultiQC](https://multiqc.info/)
+- Illumina: [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/), [MultiQC](https://multiqc.info/)
 
 # Options
 
