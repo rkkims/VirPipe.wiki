@@ -4,7 +4,7 @@
 # [Reproducing sample results](https://github.com/KijinKims/VirPipe/wiki/Reproducing-sample-results)
 # [Custom databases](https://github.com/KijinKims/VirPipe/wiki/Custom-databases)
 # [Command structure](https://github.com/KijinKims/VirPipe/wiki/Command-structure)
-# [Subcommands](https://github.com/KijinKims/VirPipe/wiki/Subcommands)
+# [Tasks](https://github.com/KijinKims/VirPipe/wiki/Tasks)
 > [all](https://github.com/KijinKims/VirPipe/wiki/all)
 
 > [qc](https://github.com/KijinKims/VirPipe/wiki/qc)
