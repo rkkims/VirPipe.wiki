@@ -4,8 +4,6 @@ virpipe preprocess --image IMAGE --prefix PREFIX [--outdir OUTDIR] [--resume] --
 
 The task `preprocess` is for filtering input reads depending on their quality or read length and trimming adapter sequences.
 
-`--illumina-min-read-quality`: (Int, default 8) For nanopore reads, the threshold for quality filtering.
-
-`--nanopore-min-read-quality`: (Int, default 8) For nanopore reads, the threshold for read length filtering.
-
-`--nanopore-min-read-length `: (Int, default 200) For illumina reads, the threshold for quality filtering.
+- `--illumina-min-read-quality`: (Int, default 8) For nanopore reads, the threshold for quality filtering.
+- `--nanopore-min-read-quality`: (Int, default 8) For nanopore reads, the threshold for read length filtering.
+- `--nanopore-min-read-length `: (Int, default 200) For illumina reads, the threshold for quality filtering.
