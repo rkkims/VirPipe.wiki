@@ -41,8 +41,8 @@ Below is the workflow diagram showing what tasks are executed in which order.
 <img src="https://github.com/KijinKims/VirPipe/blob/master/img/workflow_figure.png" width="500">
 
 # Options
-- `--save-preprocessed`: (Boolean)
-- `--save-host-removed`: (Boolean)
-- `--save-map-bam`: (Boolean)
-- `--skip-*`: (Boolean)
-- `--do-zoonotic-rank`: (Boolean)
+- `--save-preprocessed`: (Boolean) The flag to indicate whether preprocessed FASTQ will be saved in the output directory.
+- `--save-host-removed`: (Boolean) The flag to indicate whether host-removed FASTQ will be saved in the output directory.
+- `--save-map-bam`: (Boolean) The flag to indicate whether intermediate BAM files generated during `map` task will be saved in the output directory.
+- `--skip-*`: (Boolean) The flag to indicate whether the specified task will be skipped.
+- `--do-zoonotic-rank`: (Boolean) The flag to indicate whether the task `zoonotic-risk` will be skipped. As a default, the task `zoonotic-risk` is skipped because of too long processing time.
