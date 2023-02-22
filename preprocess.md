@@ -1,8 +1,8 @@
 ```console
-virpipe filter [subtask]
+virpipe preprocess --image IMAGE --prefix PREFIX [--outdir OUTDIR] [--resume] --platform [{illumina,nanopore}] --fastq FASTQ [--fastq2 FASTQ2] [--save-preprocessed] [--illumina-min-read-quality 8] [--nanopore-min-read-quality 8] [--nanopore-min-read-length 200]
 ```
 
-The subcommand `filter` is used for filtering various input file that is dependent on the subcommand.
+The task `preprocess` is for filtering input reads depending on the quality or read length and trimming adapter sequences.
 
 # Subtasks
 
