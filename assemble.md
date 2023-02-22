@@ -8,7 +8,7 @@ virpipe assemble [-h] --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 
 The task `assemble` is for 
 
-# Employed tools
+# Used tools
 - Nanopore: [Flye](https://github.com/fenderglass/Flye), [MEGAHIT](https://github.com/voutcn/megahit), [Canu](https://github.com/marbl/canu)
 - Illumina: [Spades](https://cab.spbu.ru/software/spades/)
 
