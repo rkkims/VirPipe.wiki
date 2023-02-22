@@ -17,4 +17,4 @@ The task `classify-taxonomy` is for classifying each read into a taxonomy using 
 # Options
 - `--kraken2-confidence-threshold`: (Float, default 0.1) 
 - `--kraken2-db`: (Directory) Database for Kraken2. It should be the path of a directory containing files such as `.k2d` and so on.
-- `--centrifuge-db`: (Path) Database for Centrifuge. Please note that it should be the directory + basename of indexes. For example, if the path of the database directory is `/path/to/dir/centrifuge_db` and it contains indexes such as `abv.1.cf`, `abv.2.cf`, and so on, `/path/to/dir/centrifuge_db/abv` should be given to this option.
+- `--centrifuge-db`: (Path) Database for Centrifuge. Please note that it should be the directory + **basename** of indexes. For example, if the path of the database directory is `/path/to/dir/centrifuge_db` and it contains indexes such as `abv.1.cf`, `abv.2.cf`, and so on, `/path/to/dir/centrifuge_db/abv` should be given to this option.
