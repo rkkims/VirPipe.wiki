@@ -17,7 +17,7 @@ VirPipe employs [Centrifuge](https://ccb.jhu.edu/software/centrifuge/index.shtml
 Some prebuilt centrifuge databases can be downloaded at the [program's homepage](https://ccb.jhu.edu/software/centrifuge/index.shtml). But no database only for viral sequences is provided and should be built on the user's end. We have built a database only with refseq viral sequences and shared it via [Zenodo](https://zenodo.org/record/7662919).
 
 # BLAST Database <a name="blast"></a>
-VirPipe runs [BLAST](https://github.com/KijinKims/VirPipe/wiki/blast) as a post-assembly analysis. 
+VirPipe runs [BLAST](https://blast.ncbi.nlm.nih.gov/) as a post-assembly analysis. 
 
 ## Download the prebuilt BLAST database
 As NCBI uploads the prebuilt BLAST database to its [ftp server](https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download it.
