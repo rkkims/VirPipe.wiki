@@ -83,7 +83,7 @@ However, from experience, manual download through a browser is faster and more s
 
 [Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20221209.tar.gz)
 
-The current list of databases is shown below.
+The current list of databases is shown below. We are looking for the way to reduce the size of taxonomizr database by limiting the taxons to viruses.
 | Name | Compressed size (GB) | Decompressed size (GB) | Included taxons |
 |---|---|---|---|
 | Kraken2 | 0.4 | 0.5 | Refseq_viral |
