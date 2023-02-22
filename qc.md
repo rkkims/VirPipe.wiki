@@ -8,7 +8,7 @@ virpipe qc --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 
 The task `qc` is for producing a quality control report for input reads.
 
-# Employed tools
+# Used tools
 - Nanopore: [NanoPlot](https://github.com/wdecoster/NanoPlot)
 - Illumina: [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/), [MultiQC](https://multiqc.info/)
 
