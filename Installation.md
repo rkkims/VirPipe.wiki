@@ -102,4 +102,4 @@ conda create -n virpipe -c skkujin virpipe
 conda activate virpipe
 ```
 
-If you completed every step, [you could test your installation]().
+If you completed every step, [you could test your installation](https://github.com/KijinKims/VirPipe/wiki/Test).
