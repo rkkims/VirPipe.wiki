@@ -11,6 +11,8 @@
 
 > [preprocess](https://github.com/KijinKims/VirPipe/wiki/preprocess)
 
+> [remove-host](https://github.com/KijinKims/VirPipe/wiki/remove-host)
+
 > [map](https://github.com/KijinKims/VirPipe/wiki/map)
 
 > [classify-taxonomy](https://github.com/KijinKims/VirPipe/wiki/classify-taxonomy)
