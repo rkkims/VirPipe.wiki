@@ -1,15 +1,16 @@
 ```console
-virpipe assembly --platform [nanopore|illumina] --prefix (String) --x (Path) [--tool (flye|megahit|canu|spades)
+virpipe assemble [-h] --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
+                        [--resume] --platform [{illumina,nanopore}] \
+                        --fastq FASTQ [--fastq2 FASTQ2] \
+                        [--assembly-tool [{spades,megahit,canu,flye}]] \
+                        [--min-contig-length 600]
 ```
-- input: input read file in `.fastq` format
-- output: FASTA file containing contigs
 
-The subcommand `qc` is for producing quality control report for input reads.
+The task `assemble` is for 
 
 # Employed tools
 - Nanopore: [Flye](https://github.com/fenderglass/Flye), [MEGAHIT](https://github.com/voutcn/megahit), [Canu](https://github.com/marbl/canu)
 - Illumina: [Spades](https://cab.spbu.ru/software/spades/)
 
 # Options
-## Optional
 - `--tool` or `-t`: (choices: flye, megahit, canu, spades)
