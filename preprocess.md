@@ -14,6 +14,6 @@ The task `preprocess` is for filtering input reads depending on their quality or
 - Illumina: [PrinSeq](https://prinseq.sourceforge.net/), [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
 # Options
-- `--illumina-min-read-quality`: (Int, default 8) Threshold for read quality filtering for nanopore reads.
-- `--nanopore-min-read-quality`: (Int, default 8) Threshold for read length filtering for nanopore reads.
-- `--nanopore-min-read-length `: (Int, default 200) Threshold for read quality filtering for illumina reads.
+- `--nanopore-min-read-quality`: (Int, default 8) Threshold for read quality filtering for nanopore reads.
+- `--nanopore-min-read-length`: (Int, default 8) Threshold for read length filtering for nanopore reads.
+- `--illumina-min-read-quality`: (Int, default 200) Threshold for read quality filtering for illumina reads.
