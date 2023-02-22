@@ -5,7 +5,7 @@ virpipe polish --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 
 The task `polish` is for
 
-# Employed tools
+# Used tools
 [Racon](https://github.com/fenderglass/Flye), [Minimap2](https://github.com/lh3/minimap2), [Medaka](https://github.com/voutcn/megahit)
 
 # Options
