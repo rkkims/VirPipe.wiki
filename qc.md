@@ -1,5 +1,9 @@
 ```console
-virpipe qc --image IMAGE --prefix PREFIX [--outdir OUTDIR] [--resume] --platform [{illumina,nanopore}] --fastq FASTQ [--fastq2 FASTQ2] [--nanopore-min-read-quality 8] [--nanopore-min-read-length 200]
+virpipe qc --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
+                  [--resume] --platform [{illumina,nanopore}] \
+                  --fastq FASTQ [--fastq2 FASTQ2] \
+                  [--nanopore-min-read-quality 8] \
+                  [--nanopore-min-read-length 200]
 ```
 
 The task `qc` is for producing a quality control report for input reads.
