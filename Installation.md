@@ -73,11 +73,11 @@ docker build -t virpipe --build-arg USER_ID=$(id -u) --build-arg GROUP_ID=$(id -
 ```
 
 # Download databases <a name="database"></a>
-For user convenience, we periodically upload ready-made databases to [Zenodo](https://zenodo.org). You could download it by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh) in the home folder of the cloned repository.
+You could download ready-made databases by executing the [bash script](https://github.com/KijinKims/VirPipe/blob/master/download_database.sh) in the home folder of the cloned repository.
 ```console
 sh download_database.sh
 ```
-This script downloads [ref_viruses_rep_genomes database](https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/ref_viruses_rep_genomes.tar.gz) for BLAST, [k2_viral database](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20221209.tar.gz) for Kraken2, a custom database built with refseq viral sequences for Centrifuge, and a database for taxonomizr. Last two are fetched from [Zenodo](https://zenodo.org/record/7662919)
+This script downloads [ref_viruses_rep_genomes database](https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/ref_viruses_rep_genomes.tar.gz) for BLAST, [k2_viral database](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20221209.tar.gz) for Kraken2, a custom database built with refseq viral sequences for Centrifuge, and a database for taxonomizr. Last two are fetched from [Zenodo].(https://zenodo.org/record/7662919)
 
 However, from experience, manual download through a browser is faster and more stable. So you could do it manually via the links below if the script above doesn't work well.
 
