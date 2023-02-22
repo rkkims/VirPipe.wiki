@@ -60,7 +60,7 @@ Note! Docker should be installed, and the user must have permission to access Do
 docker run hello-world
 ```
 
-If you have already installed it but can't access Docker, try the command below.
+Try the command below if you have already installed Docker but can't access it.
 ```console
 newgrp docker
 ```
