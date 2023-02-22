@@ -8,7 +8,7 @@ virpipe remove-host --image IMAGE --prefix PREFIX \
 
 The task `remove-host` is for 
 
-# Employed tools
+# Used tools
 [Minimap2](https://github.com/lh3/minimap2), [bedtools](https://bedtools.readthedocs.io/en/latest/), [samtools](https://www.htslib.org/)
 
 # Options
