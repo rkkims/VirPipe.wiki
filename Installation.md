@@ -1,6 +1,6 @@
 NOTE! VirPipe is intended to run on **Linux** and **Mac OS**. It is highly likely not to run on Windows.
 
-The requirements of VirPipe are [Conda](https://docs.conda.io/en/latest/), [Git](https://git-scm.com), [Docker](https://www.docker.com) and [Git LFS](https://git-lfs.com/)(Only for zoonotic rank).
+The requirements of VirPipe are [Conda](https://docs.conda.io/en/latest/), [Git](https://git-scm.com), [Docker](https://www.docker.com), and [Git LFS](https://git-lfs.com/)(Only for zoonotic rank).
 
 # Quick Start
 
