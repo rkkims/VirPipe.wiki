@@ -1,12 +1,10 @@
 ```console
-virpipe report blast --prefix (String) --x (Path) [--taxonomizr-db (Path)]
+virpipe postassembly zoonosis --prefix (String) --x (Path)
 ```
-- input: BLAST result file
-- output: interactive BLAST result tables
+- input: FASTA file containing contigs
+- output: zoonotic rank result files
 
-# Employed tools
-[taxonomizr](https://github.com/sherrillmix/taxonomizr)
-
-# Options
-## Optional
-- `--taxonomizr-db`: (Path)
+### Employed tools
+[Zoonotic rank](https://github.com/Nardus/zoonotic_rank), [Prodigal](https://github.com/hyattpd/Prodigal)
+### Options
+`zoonosis` subtask has no subtask-specific option.
