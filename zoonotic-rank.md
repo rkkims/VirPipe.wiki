@@ -4,8 +4,10 @@ virpipe zoonotic-rank --image IMAGE --prefix PREFIX \
                       --fasta FASTA
 ```
 
-### Employed tools
+The task `zoonotic-rank` is for
+
+# Employed tools
 [Zoonotic rank](https://github.com/Nardus/zoonotic_rank), [Prodigal](https://github.com/hyattpd/Prodigal)
 
-### Options
+# Options
 `zoonotic-rank` task has no task-specific option.
