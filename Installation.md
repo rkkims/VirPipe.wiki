@@ -46,7 +46,7 @@ If Git LFS is installed on your computer, large files used by zoonotic rank will
 git clone https://github.com/KijinKims/virpipe
 ```
 
-If you already cloned it before but want to update it
+If you already cloned before but want to update it
 
 ```console
 git fetch
