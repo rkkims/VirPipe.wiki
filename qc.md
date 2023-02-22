@@ -1,10 +1,8 @@
 ```console
-virpipe qc --platform [nanopore|illumina] --prefix (String) --x (Path)
+virpipe qc --image IMAGE --prefix PREFIX [--outdir OUTDIR] [--resume] --platform [{illumina,nanopore}] --fastq FASTQ [--fastq2 FASTQ2] [--nanopore-min-read-quality 8] [--nanopore-min-read-length 200]
 ```
-- input: input read file in `.fastq` format
-- output: QC report for the input reads
 
-The subcommand `qc` is for producing quality control report for input reads.
+The task `qc` is for producing a quality control report for input reads.
 
 # Employed tools
 - Nanopore: [NanoPlot](https://github.com/wdecoster/NanoPlot)
@@ -12,4 +10,5 @@ The subcommand `qc` is for producing quality control report for input reads.
 
 # Options
 
-`qc` subcommand has no subcommand-specific option.
+`--nanopore-min-read-quality`
+`--nanopore-min-read-length`
