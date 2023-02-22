@@ -2,7 +2,7 @@
 virpipe all --platform [nanopore|illumina] --prefix (String) --x (Path) [--host-genome (Path) --assembly-tool (flye|megahit|canu|spades) --skip-qc --skip-filter-reads --skip-filter-host --skip-map --skip-taxclassify --skip-assembly --skip-blast --skip-zoonosis]
 ```
 
-`all` subcommand executes all tasks available in VirPipe in a reasonable order.
+`all` task executes all tasks available in VirPipe in a reasonable order.
 
 # Workflow
 Below is the workflow diagram showing what tasks are executed in which order.
