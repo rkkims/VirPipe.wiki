@@ -32,7 +32,7 @@ Each step only has very few commands to execute. You could make it just by follo
 
 # Clone the git repository <a name="clone"></a>
 
-You need to clone the [VirPipe git repository](https://github.com/KijinKims/virpipe) to install it.
+You need to clone the [VirPipe git repository](https://github.com/KijinKims/virpipe) to install VirPipe.
 
 You can clone the repo by typing the commands below.
 
