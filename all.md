@@ -32,7 +32,7 @@ virpipe all --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
                    [--args-from-file [ARGS_FROM_FILE]]
 ```
 
-`all` task executes all tasks available in VirPipe in a reasonable order.
+The task `all` executes all tasks available in VirPipe in a reasonable order.
 
 # Workflow
 Below is the workflow diagram showing what tasks are executed in which order.
