@@ -57,4 +57,4 @@ makeblastdb -in viruses.fasta -parse_seqids -taxid_map taxidmapfile -dbtype nucl
 ```
 
 # Taxonomy Database <a name="taxonomy"></a>
-VirPipe annotates BLAST results with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R. A database that associates accessions with taxonomies is needed in the process, and you can download it on [Zenodo](https://zenodo.org/record/7662919).
+VirPipe annotates BLAST results with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R. A database that associates accessions with taxonomies is needed in the process, and you can download it on [Zenodo](https://zenodo.org/record/7662919) repository.
