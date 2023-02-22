@@ -6,6 +6,8 @@ virpipe blast --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
                      --taxonomizr-db [TAXONOMIZR_DB]
 ```
 
+The task `blast` is for
+
 ### Employed tools
 [BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), [taxonomizr](https://github.com/sherrillmix/taxonomizr)
 
