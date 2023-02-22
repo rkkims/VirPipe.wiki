@@ -1,11 +1,13 @@
 ```console
 virpipe taxclassify --platform [nanopore|illumina] --prefix (String) --x (Path) [--kraken2-db (Path) ]
 ```
-- input: input read file in `.fastq` format
-- output: kraken result in krona chart and heatmaps
+
+
 
 # Employed tools
-[Kraken2](https://ccb.jhu.edu/software/kraken2/), [Krona](https://github.com/marbl/Krona), [MetaComp](https://github.com/seninp-bioinfo/MetaComp)
+- Nanopore: [Centrifuge](https://ccb.jhu.edu/software/centrifuge/)
+- Illumina: [Kraken2](https://ccb.jhu.edu/software/kraken2/)
+- Common: [Krona](https://github.com/marbl/Krona) and [MetaComp](https://github.com/seninp-bioinfo/MetaComp)
 
 # Options
 ## Optional
