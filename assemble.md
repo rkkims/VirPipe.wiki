@@ -13,4 +13,5 @@ The task `assemble` is for
 - Illumina: [Spades](https://cab.spbu.ru/software/spades/)
 
 # Options
-- `--tool` or `-t`: (choices: flye, megahit, canu, spades)
+- `--assembly-tool`: (choices: flye, megahit, canu, spades)
+- `--min-contig-length`: (Int, default 600)
