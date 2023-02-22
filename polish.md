@@ -10,5 +10,4 @@ virpipe polish --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 
 # Options
 
-- `--tool`, `-t`: (choices: racon, medaka)
-- `--reads`: (Path)
+- `--reads`: (File)
