@@ -1,26 +1,28 @@
-# Reference sequences
-Subcommand `map` requires the reference sequences onto which input reads are mapped.
-
 # Kraken2 Database
-VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify). 
+VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify) of Illumina reads. 
 
 Kraken2 database can be downloaded at [Kraken2 Refseq index page](https://benlangmead.github.io/aws-indexes/k2) or built as explained at [official kraken2 github](https://github.com/DerrickWood/kraken2/wiki/Manual#custom-databases).
 
+# Centrifuge Database
+VirPipe employs [Centrifuge](https://ccb.jhu.edu/software/centrifuge/index.shtml) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify) of Nanopore reads. 
+
+Some prebuilt centrifuge databases can be downloaded at the program's homepage. But no database only for viral sequences is provided and should be built on the user's end. We have built a database only with refseq viral sequences and shared it via [Zenodo](https://zenodo.org/record/7639032).
+
 # BLAST Database
-VirPipe runs BLAST as a [post assembly](https://github.com/KijinKims/VirPipe/wiki/postassembly) analysis. 
+VirPipe runs [BLAST](https://github.com/KijinKims/VirPipe/wiki/blast) as a post-assembly analysis. 
 
 ## Download the prebuilt BLAST database
-As NCBI uploads prebuilt BLAST database to its [ftp server](ftp://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download it.
+As NCBI uploads the prebuilt BLAST database to its [ftp server](https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/), you could download it.
 
 ## Build a new BLAST database
-Unfortunately, NCBI doesn't provide virus-specific BLAST database except for Betacoronavirus. Instead, you could build new BLAST database with your own sequences. In this case, you need to install blast+ locally. Follow the instructions below:
+Instead, you could build new BLAST database with your own sequences. In this case, you need to install blast+ locally. Follow the instructions below:
 
 0. Install BLAST+ (if you have not done before)
 ```console
 conda create -n blast blast && conda activate blast
 ```
 
-1. Download accession2taxid from NCBI and uncompress the file
+1. Download accession2taxid from NCBI and decompress the file
 ```console
 # Download can take several minutes
 wget ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/nucl_gb.accession2taxid.gz && tar -xzvf nucl_gb.accession2taxid.gz
@@ -47,4 +49,4 @@ makeblastdb -in viruses.fasta -parse_seqids -taxid_map taxidmapfile -dbtype nucl
 ```
 
 # Taxonomy Database
-VirPipe annotates BLAST result with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R.
+VirPipe annotates BLAST results with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R. A database that associates accessions with taxonomies is needed in the process, and you can download it on [Zenodo](https://zenodo.org/record/7639032).
