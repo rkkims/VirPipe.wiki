@@ -10,6 +10,5 @@ The task `qc` is for producing a quality control report for input reads.
 
 # Options
 
-`--nanopore-min-read-quality`: (Int, default 8) For nanopore reads, QC statistics are calculated only with the reads over this quality score.
-
-`--nanopore-min-read-length`: (Int, default 200) For nanopore reads, QC statistics are calculated only with the reads over this read length.
+- `--nanopore-min-read-quality`: (Int, default 8) For nanopore reads, QC statistics are calculated only with the reads over this quality score.
+- `--nanopore-min-read-length`: (Int, default 200) For nanopore reads, QC statistics are calculated only with the reads over this read length.
