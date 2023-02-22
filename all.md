@@ -41,6 +41,8 @@ Below is the workflow diagram showing what tasks are executed in which order.
 <img src="https://github.com/KijinKims/VirPipe/blob/master/img/workflow_figure.png" width="500">
 
 # Options
-- `--host-genome`: (Path)
-- `--assembly-tool`: (choices: flye, megahit, canu, spades)
-- `--skip-*`: (qc, filter-reads, filter-host, map, taxclassify, assembly, blast, zoonosis)
+- `--save-preprocessed`: (Boolean)
+- `--save-host-removed`: (Boolean)
+- `--save-map-bam`: (Boolean)
+- `--skip-*`: (Boolean)
+- `--do-zoonotic-rank`: (Boolean)
