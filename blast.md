@@ -6,7 +6,7 @@ virpipe blast --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
                      --taxonomizr-db [TAXONOMIZR_DB]
 ```
 
-The task `blast` is for
+The task `blast` is for running blast with input `.fasta` file. BLAST result gets associated with taxonomies by taxonomizr and exported as tables with useful features in html format.
 
 # Used tools
 [BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), [taxonomizr](https://github.com/sherrillmix/taxonomizr)
