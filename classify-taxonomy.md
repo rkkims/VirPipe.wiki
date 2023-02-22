@@ -7,6 +7,7 @@ virpipe classify-taxonomy --image IMAGE --prefix PREFIX \
                                  [--kraken2-db [KRAKEN2_DB]] \
                                  [--centrifuge-db [CENTRIFUGE_DB]]
 ```
+The task `classify-taxonomy` is 
 
 # Employed tools
 - Nanopore: [Centrifuge](https://ccb.jhu.edu/software/centrifuge/)
