@@ -7,12 +7,12 @@
 [Taxonomy Database](#taxonomy)
 
 # Kraken2 Database <a name="kraken"></a>
-VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify) of Illumina reads. 
+VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/classify-taxonomy) of Illumina reads. 
 
 Kraken2 database can be downloaded at [Kraken2 Refseq index page](https://benlangmead.github.io/aws-indexes/k2) or built as explained at [official kraken2 github](https://github.com/DerrickWood/kraken2/wiki/Manual#custom-databases).
 
 # Centrifuge Database <a name="centrifuge"></a>
-VirPipe employs [Centrifuge](https://ccb.jhu.edu/software/centrifuge/index.shtml) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify) of Nanopore reads. 
+VirPipe employs [Centrifuge](https://ccb.jhu.edu/software/centrifuge/index.shtml) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/classify-taxonomy) of Nanopore reads. 
 
 Some prebuilt centrifuge databases can be downloaded at the program's homepage. But no database only for viral sequences is provided and should be built on the user's end. We have built a database only with refseq viral sequences and shared it via [Zenodo](https://zenodo.org/record/7639032).
 
