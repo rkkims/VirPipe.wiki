@@ -1,14 +1,19 @@
-# Kraken2 Database
+[Kraken2 Database](#kraken)
+[Centrifuge Database](#centrifuge)
+[BLAST Database](#blast)
+[Taxonomy Database](#taxonomy)
+
+# Kraken2 Database <a name="kraken"></a>
 VirPipe employs [Kraken2](https://ccb.jhu.edu/software/kraken2/) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify) of Illumina reads. 
 
 Kraken2 database can be downloaded at [Kraken2 Refseq index page](https://benlangmead.github.io/aws-indexes/k2) or built as explained at [official kraken2 github](https://github.com/DerrickWood/kraken2/wiki/Manual#custom-databases).
 
-# Centrifuge Database
+# Centrifuge Database <a name="centrifuge"></a>
 VirPipe employs [Centrifuge](https://ccb.jhu.edu/software/centrifuge/index.shtml) for [taxonomic classification](https://github.com/KijinKims/VirPipe/wiki/tax_classify) of Nanopore reads. 
 
 Some prebuilt centrifuge databases can be downloaded at the program's homepage. But no database only for viral sequences is provided and should be built on the user's end. We have built a database only with refseq viral sequences and shared it via [Zenodo](https://zenodo.org/record/7639032).
 
-# BLAST Database
+# BLAST Database <a name="blast"></a>
 VirPipe runs [BLAST](https://github.com/KijinKims/VirPipe/wiki/blast) as a post-assembly analysis. 
 
 ## Download the prebuilt BLAST database
@@ -48,5 +53,5 @@ blast_dbname=viruses
 makeblastdb -in viruses.fasta -parse_seqids -taxid_map taxidmapfile -dbtype nucl -out $blast_dbname
 ```
 
-# Taxonomy Database
+# Taxonomy Database <a name="taxonomy"></a>
 VirPipe annotates BLAST results with taxonomy information. This is possible by utilizing [taxnomizr](https://cran.r-project.org/package=taxonomizr) package in R. A database that associates accessions with taxonomies is needed in the process, and you can download it on [Zenodo](https://zenodo.org/record/7639032).
