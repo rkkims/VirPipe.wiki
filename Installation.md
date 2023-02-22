@@ -77,17 +77,15 @@ For user convenience, we periodically upload ready-made databases to [Zenodo](ht
 ```console
 sh download_database.sh
 ```
+This script downloads [ref_viruses_rep_genomes database] (https://ftp.ncbi.nlm.nih.gov/blast/db/v5/v5/ref_viruses_rep_genomes.tar.gz) for BLAST, [k2_viral database](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20221209.tar.gz) for Kraken2, a custom database built with refseq viral sequences for Centrifuge, and a database for taxonomizr. Last two are fetched from [Zenodo](https://zenodo.org/record/7662919)
+
 However, from experience, manual download through a browser is faster and more stable. So you could do it manually via the links below if the script above doesn't work well.
-
-[VirPipe databases at Zenodo](https://zenodo.org/record/7639032)
-
-[Kraken2 Viral index](https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20221209.tar.gz)
 
 The current list of databases is shown below. We are looking for the way to reduce the size of taxonomizr database by limiting the taxons to viruses.
 | Name | Compressed size (GB) | Decompressed size (GB) | Included taxons |
 |---|---|---|---|
 | Kraken2 | 0.4 | 0.5 | Refseq_viral |
-| BLAST | 0.1 | 0.1 | Refseq_viral |
+| BLAST | 0.1 | 0.1 | ref_viruses_rep_genomes |
 | Centrifuge | 0.1 | 0.2 | Refseq_viral |
 | Taxonomizr | 6.5 | 36 | All |
 | Total | 7.3 | 36.9 | |
