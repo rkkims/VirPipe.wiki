@@ -8,10 +8,10 @@ virpipe blast --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 
 The task `blast` is for
 
-### Employed tools
+# Employed tools
 [BLAST](https://www.ncbi.nlm.nih.gov/BLAST/), [taxonomizr](https://github.com/sherrillmix/taxonomizr)
 
-### Options
+# Options
 - `--tool` or `-t`: (choices: blastn, megablast)
 - `--blast-db-dir` or `-d`: (Path)
 - `--blast-db-name` or `-n`: (String)
