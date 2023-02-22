@@ -7,8 +7,8 @@ virpipe all --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
                    [--nanopore-min-read-quality 8] \
                    [--nanopore-min-read-length 200] \
                    [--host-genome [HOST_GENOME]] \
-                   [--save-map-bam] [--ref [REF ...]] [--dir-ref [DIR_REF]] \
-                   [--min-avg-cov 1.0] \
+                   [--ref [REF ...]] [--dir-ref [DIR_REF]] \
+                   [--save-map-bam] [--min-avg-cov 1.0] \
                    [--kraken2-confidence-threshold 0.1] \
                    [--kraken2-db [KRAKEN2_DB]] \
                    [--centrifuge-db [CENTRIFUGE_DB]] \
