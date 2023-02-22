@@ -9,7 +9,7 @@ virpipe preprocess --image IMAGE --prefix PREFIX [--outdir OUTDIR] \
 
 The task `preprocess` is for filtering input reads depending on their quality or read length and trimming adapter sequences.
 
-# Employed tools
+# Used tools
 - Nanopore: [Nanofilt](https://github.com/wdecoster/nanofilt)
 - Illumina: [PrinSeq](https://prinseq.sourceforge.net/), [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
