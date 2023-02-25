@@ -45,4 +45,4 @@ Below is the workflow diagram showing what tasks are executed in which order.
 - `--save-host-removed`: (Boolean) The flag to indicate whether host-removed FASTQ will be saved in the output directory.
 - `--save-map-bam`: (Boolean) The flag to indicate whether intermediate BAM files generated during `map` task will be saved in the output directory.
 - `--skip-*`: (Boolean) The flag to indicate whether the specified task will be skipped.
-- `--do-zoonotic-rank`: (Boolean) The flag to indicate whether the task `zoonotic-risk` will be skipped. As a default, the task `zoonotic-risk` is skipped because of too long processing time.
+- `--do-zoonotic-rank`: (Boolean) The flag to indicate whether the task `zoonotic-risk` will be done. As a default, the task `zoonotic-risk` is skipped because of too long processing time.
