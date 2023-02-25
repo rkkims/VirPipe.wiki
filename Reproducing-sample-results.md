@@ -3,7 +3,13 @@ Download input fastq files from NCBI Genbank with given accession IDs in the pub
 
 ### Run with `all` task
 Reference sequences can be downloaded from Zenodo repository.
+
 Provided that VirPipe is installed as written in installation page, you can make sample results with the command below with [prefix] and [fastq] replaced with a wanted prefix and actual fastq path.
+
 ```console
-virpipe all --image virpipe --platform nanopore --blast-db databases/ref_viruses_rep_genomes/ref_viruses_rep_genomes --taxonomizr-db databases/accessionTaxa.sql --dir-ref ref_seq/ --centrifuge-db databases/centrifuge_db/abv --prefix [prefix] --fastq [fastq]
+virpipe all --image virpipe --platform nanopore \
+--blast-db databases/ref_viruses_rep_genomes/ref_viruses_rep_genomes \
+--taxonomizr-db databases/accessionTaxa.sql --dir-ref ref_seq/ \
+--centrifuge-db databases/centrifuge_db/abv \
+--prefix [prefix] --fastq [fastq]
 ```
