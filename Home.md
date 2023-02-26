@@ -1,4 +1,4 @@
-VirPipe is a virus sequence detection pipeline supporting Nanopore, and Illumina reads. The pipeline consists of three main analyses: Reference mapping, Taxonomic classification, and De novo assembly.
+VirPipe is a virus sequence detection pipeline supporting Nanopore and Illumina reads. The pipeline consists of three main analyses: Reference mapping, Taxonomic classification, and De novo assembly.
 The intended purpose of this program is to enable users to produce ready-made pipelines via a user-friendly interface.
 
 VirPipe's features are as follows:
