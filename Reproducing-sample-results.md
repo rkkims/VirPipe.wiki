@@ -6,10 +6,20 @@ Reference sequences can be downloaded from Zenodo repository.
 
 Provided that VirPipe is installed as written in installation page, you can make sample results with the command below with `[prefix]` and `[fastq]` replaced by a wanted prefix and actual fastq path.
 
+#### For Nanopore input,
 ```console
 virpipe all --image virpipe --platform nanopore \
 --blast-db databases/ref_viruses_rep_genomes/ref_viruses_rep_genomes \
 --taxonomizr-db databases/accessionTaxa.sql --dir-ref ref_seq/ \
 --centrifuge-db databases/centrifuge_db/abv \
 --prefix [prefix] --fastq [fastq]
+```
+
+#### For Illumina input,
+```console
+virpipe all --image virpipe --platform illumina \
+--blast-db databases/ref_viruses_rep_genomes/ref_viruses_rep_genomes \
+--taxonomizr-db databases/accessionTaxa.sql --dir-ref ref_seq/ \
+--kraken2-db databases/k2_viral \
+--prefix [prefix] --fastq [fastq] --fastq2
 ```
