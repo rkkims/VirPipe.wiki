@@ -2,7 +2,7 @@ To test if virpipe is installed successfully, you can do a test run with test in
 
 ```console
 cd test/
-virpipe --image virpipe --prefix virpipe_test --platform nanopore --fastq test.fastq
+virpipe qc --image virpipe --prefix virpipe_test --platform nanopore --fastq test.fastq
 ```
 
 If the installation were successful, It would generate a qc report under `virpipe_test/qc` folder.
