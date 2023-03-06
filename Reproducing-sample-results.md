@@ -2,7 +2,7 @@
 Download input fastq files from NCBI Genbank with given accession IDs in the publication
 
 ### Run with `all` task
-Reference sequences can be downloaded from [Zenodo repository](https://zenodo.org/record/7677441).
+Reference sequences can be downloaded from [Zenodo repository](https://zenodo.org/record/7700950).
 
 Provided that VirPipe is installed as written in [installation page](https://github.com/KijinKims/VirPipe/wiki/Installation), you can make sample results with the command below with `[fastq]`, `[fastq2]`, and `[prefix]` replaced by a wanted prefix and the actual paths of input files.
 
