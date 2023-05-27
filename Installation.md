@@ -95,6 +95,16 @@ The current list of databases is shown below. We are looking for the way to redu
 Even though the built docker image can be used directly, a python wrapper is provided for its easier use.
 The wrapper can be installed simply with conda package manager.
 
+Please install Bioconda if you nat have done it before.
+```console
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+conda config --set channel_priority strict
+```
+
+You could install virpipe conda package then.
+
 ```console
 conda create -n virpipe -c skkujin virpipe
 conda activate virpipe
